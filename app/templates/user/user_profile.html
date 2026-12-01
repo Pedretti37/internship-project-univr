@@ -165,9 +165,21 @@
                                 </div>
                             </div>
 
-                            <!-- Qualificatin trends data -->
+                            <!-- Qualification trends data -->
                             <details>
-                                <summary>Qualification Trends ({{ current_year }}-2035)</summary>
+                                <summary>
+                                    Qualification Trends ({{ current_year }}-2035)
+                                    {% if item.qualifications_data.error %}
+                                        <span class="badge badge-info">No data</span>
+                                    {% else %}
+                                        {% for name, label in [('high', 'High'), ('medium', 'Med'), ('low', 'Low')] %}
+                                            {% set l = item.qualifications_data.levels[name] %}
+                                            <span class="badge {% if l.trend == 'Growing' %}badge-success{% elif l.trend == 'Declining' %}badge-danger{% else %}badge-info{% endif %}" style="margin-left: 6px;">
+                                                {{ label }} {{ '%+.1f'|format(l.growth_pct) }}%
+                                            </span>
+                                        {% endfor %}
+                                    {% endif %}
+                                </summary>
                                 <div class="history-table-container">
                                     <table>
                                         <thead><tr><th>Year</th><th>High %</th><th>Med %</th><th>Low %</th></tr></thead>
@@ -182,7 +194,12 @@
 
                             <!-- Job openings data -->
                             <details>
-                                <summary>Job Openings Forecast ({{ current_year }}-2035)</summary>
+                                <summary>
+                                    Job Openings Forecast ({{ current_year }}-2035)
+                                    <span class="badge {% if item.job_openings_data.trend == 'Growing' %}badge-success{% elif item.job_openings_data.trend == 'Declining' %}badge-danger{% else %}badge-info{% endif %}">
+                                        {{ item.job_openings_data.trend }} ({{ item.job_openings_data.growth_pct }}%)
+                                    </span>
+                                </summary>
                                 <div class="history-table-container">
                                     <table>
                                         <thead><tr><th>Year</th><th>Expansion</th><th>Replacement</th><th>Total</th></tr></thead>

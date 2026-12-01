@@ -1,3 +1,5 @@
+from datetime import datetime
+
 # Forecast employment occupation trends for a given ISCO code and country
 def read_emp_occupation(db_cedefop: dict, country: str, isco_id: str) -> dict:
     country_clean = country.strip().title()
@@ -53,7 +55,30 @@ def read_qualifications(db_cedefop: dict, country: str, isco_id: str) -> dict:
     if not data:
         return {"error": f"Qualification data not found for {country_clean} and ISCO code {target_isco}"}
 
-    return data
+    return add_qualification_trend(data)
+
+def add_qualification_trend(data: dict, end_year: int = 2035, threshold: float = 1.0) -> dict:
+    start_year = datetime.now().year
+    rows = {int(r["year"]): r for r in data["history"]}
+    start, end = rows.get(start_year), rows.get(end_year)
+
+    levels = {}
+    for lvl in ("high", "medium", "low"):
+        key = f"{lvl}_pct"
+        if not start or not end or start[key] <= 0:
+            levels[lvl] = {"growth_pct": 0, "trend": "Stable"}
+            continue
+
+        growth = round((end[key] - start[key]) / start[key] * 100, 2)
+        if growth > threshold:
+            trend = "Growing"
+        elif growth < -threshold:
+            trend = "Declining"
+        else:
+            trend = "Stable"
+        levels[lvl] = {"growth_pct": growth, "trend": trend}
+
+    return {**data, "levels": levels}
 
 # Forecast job openings
 def read_job_openings(db_cedefop: dict, country: str, isco_id: str) -> dict:
@@ -65,4 +90,23 @@ def read_job_openings(db_cedefop: dict, country: str, isco_id: str) -> dict:
     if not data:
         return {"error": f"Job Openings data not found for {country_clean} and ISCO code {target_isco}"}
     
-    return data
+    return add_trend(data, "total_openings")
+
+def add_trend(data: dict, key: str, end_year: int = 2035, threshold: float = 1.0) -> dict:
+    start_year = datetime.now().year
+    rows = {int(r["year"]): r for r in data["history"]}
+    start, end = rows.get(start_year), rows.get(end_year)
+
+    if not start or not end or start[key] <= 0:
+        return {**data, "growth_pct": 0, "trend": "Stable"}
+
+    growth = round((end[key] - start[key]) / start[key] * 100, 2)
+
+    if growth > threshold:
+        trend = "Growing"
+    elif growth < -threshold:
+        trend = "Declining"
+    else:
+        trend = "Stable"
+
+    return {**data, "growth_pct": growth, "trend": trend}

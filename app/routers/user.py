@@ -557,7 +557,7 @@ async def forecast_gap_courses(
         sec_data = cedefop_read.read_emp_sector_occupation(db, country, sector, role_id_str)
         qual_data = cedefop_read.read_qualifications(db, country, role_id_str)
         job_data = cedefop_read.read_job_openings(db, country, role_id_str)
-        
+
         forecast_results.append({
             "title": role.title,  
             "isco_code": role_id_str,
