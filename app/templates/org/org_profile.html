@@ -130,13 +130,16 @@
         </section>
 
         <section class="card">
-            <div style="display: flex; justify-content: space-between; align-items: center;">
-                <h2 style="margin: 0;">Organizational Skill Gap Analysis</h2>
-                <form action="/org_global_gap" method="get" style="margin: 0;">
-                    <button type="submit" class="btn btn-primary">Analyze</button>
-                </form>
+            <div class="analysis-header">
+                <h2>Organizational Skill Gap Analysis</h2>
 
-                <a href="/org_profile" class="btn btn-primary">Close Analysis</a>
+                <div class="analysis-actions">
+                    <form action="/org_global_gap" method="get">
+                        <button type="submit" class="btn btn-primary">Analyze</button>
+                    </form>
+
+                    <a href="/org_profile" class="btn btn-primary">Close Analysis</a>
+                </div>
             </div>
             {% if analysis_active %}
                 <hr style="margin: 20px 0;">
@@ -199,55 +202,48 @@
         <section class="card">
             {% if course_to_edit %}
                 <h3>Edit Course: {{ course_to_edit.title }}</h3>
-                <form action="/edit_course/{{ course_to_edit.id }}" method="post">
+                <form action="/edit_course/{{ course_to_edit.id }}" method="post" class="course-form">
             {% else %}
                 <h3>Create a new Course</h3>
-                <form action="/add_course" method="post">
+                <form action="/add_course" method="post" class="course-form">
             {% endif %}
 
-                <div>
-                    <label for="title">Course title *</label>
-                    <input type="text" id="title" name="title" value="{{ course_to_edit.title if course_to_edit else '' }}" required>
-                </div>
-
-                <div>
-                    <label for="description">Descrption *</label>
-                    <textarea id="description" name="description" rows="4" required>{{ course_to_edit.description if course_to_edit else '' }}</textarea>
-                </div>
-
-                <div>
-                    <label for="category">Course Category *</label>
-                    <select id="category" name="category" required style="width: 100%; padding: 8px; border-radius: 4px; border: 1px solid #ccc;">
-                        <option value="" disabled {% if not course_to_edit %}selected{% endif %}>Select a category...</option>
-                        
-                        <optgroup label="Individual & Manager Level">
-                            <option value="Online Course">Online Course</option>
-                            <option value="University Course">University Course</option>
-                            <option value="Video Tutorial">Video Tutorial</option>
-                            <option value="Webinar">Webinar</option>
-                        </optgroup>
-                        
-                        <optgroup label="HR & Organization Level">
-                            <option value="Seminar">Seminar</option>
-                            <option value="Hands-on Session">Hands-on Session</option>
-                            <option value="Industrial Training">Industrial Training</option>
-                        </optgroup>
-                    </select>
-                    <small class="text-muted">This helps the system recommend the right training to the right user level.</small>
-                </div>
-
-                <div>
-                    <label for="moi">Language</label>
-                    <input type="text" id="moi" name="moi" value="{{ course_to_edit.medium_of_instruction if course_to_edit else '' }}">
-                </div>
-
-                <div style="display: flex; gap: 10px;">
-                    <div>
-                        <label for="ects">ECTS</label>
-                        <input type="number" id="ects" name="ects" min="1" value="{{ course_to_edit.ects if course_to_edit else '' }}">
+                <div class="form-grid">
+                    <div class="form-group full">
+                        <label for="title">Course title *</label>
+                        <input type="text" id="title" name="title" value="{{ course_to_edit.title if course_to_edit else '' }}" required>
                     </div>
-                    
-                    <div >
+
+                    <div class="form-group full">
+                        <label for="description">Description *</label>
+                        <textarea id="description" name="description" rows="4" required>{{ course_to_edit.description if course_to_edit else '' }}</textarea>
+                    </div>
+
+                    <div class="form-group full">
+                        <label for="category">Course Category *</label>
+                        <select id="category" name="category" required>
+                            <option value="" disabled {% if not course_to_edit %}selected{% endif %}>Select a category...</option>
+                            <optgroup label="Individual & Manager Level">
+                                <option value="Online Course">Online Course</option>
+                                <option value="University Course">University Course</option>
+                                <option value="Video Tutorial">Video Tutorial</option>
+                                <option value="Webinar">Webinar</option>
+                            </optgroup>
+                            <optgroup label="HR & Organization Level">
+                                <option value="Seminar">Seminar</option>
+                                <option value="Hands-on Session">Hands-on Session</option>
+                                <option value="Industrial Training">Industrial Training</option>
+                            </optgroup>
+                        </select>
+                        <small class="hint">This helps the system recommend the right training to the right user level.</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="moi">Language</label>
+                        <input type="text" id="moi" name="moi" value="{{ course_to_edit.medium_of_instruction if course_to_edit else '' }}">
+                    </div>
+
+                    <div class="form-group">
                         <label for="format">Format</label>
                         <select id="format" name="format">
                             <option value="" {% if not course_to_edit or not course_to_edit.format %}selected{% endif %}>Choose...</option>
@@ -256,52 +252,52 @@
                             <option value="Hybrid">Hybrid</option>
                         </select>
                     </div>
-                </div>
 
-                <div style="display: flex; gap: 10px;">
-                    <div>
+                    <div class="form-group">
+                        <label for="ects">ECTS</label>
+                        <input type="number" id="ects" name="ects" min="1" value="{{ course_to_edit.ects if course_to_edit else '' }}">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="cost">Cost (€)</label>
+                        <input type="number" id="cost" name="cost" step="0.01" value="{{ course_to_edit.cost if course_to_edit else '0.00' }}">
+                    </div>
+
+                    <div class="form-group">
                         <label for="start_date">Start date</label>
                         <input type="date" id="start_date" name="start_date" value="{{ course_to_edit.start_date if course_to_edit else '' }}">
                     </div>
 
-                    <div>
-                        <label for="duration">Duration (weeks)</label>
-                        <input type="number" id="duration_weeks" name="duration_weeks" step="1" value="{{ course_to_edit.duration_weeks if course_to_edit else '0' }}">
+                    <div class="form-group">
+                        <label for="duration_weeks">Duration (weeks)</label>
+                        <input type="number" id="duration_weeks" name="duration_weeks" step="1" min="0" value="{{ course_to_edit.duration_weeks if course_to_edit else '0' }}">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="link">Course link</label>
+                        <input type="url" id="link" name="link" placeholder="https://..." value="{{ course_to_edit.link if course_to_edit else '' }}">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="location">Location</label>
+                        <input type="text" id="location" name="location" value="{{ course_to_edit.location if course_to_edit else '' }}">
                     </div>
                 </div>
 
-                <div>
-                    <label for="cost">Cost (€)</label>
-                    <input type="number" id="cost" name="cost" step="0.01" value="{{ course_to_edit.cost if course_to_edit else '0.00' }}">
-                </div>
-
-                <div>
-                    <label for="link">Course link</label>
-                    <input type="url" id="link" name="link" placeholder="https://..." value="{{ course_to_edit.link if course_to_edit else '' }}">
-                </div>
-
-                <div>
-                    <label for="location">Location</label>
-                    <input type="text" id="location" name="location" value="{{ course_to_edit.location if course_to_edit else '' }}">
-                </div>
-
-                <div style="margin-top: 15px; display: flex; align-items: center; gap: 10px;">
-                    <input type="checkbox" id="is_public" name="is_public" value="true" checked style="width: auto;">
-                    <label for="is_public" style="margin: 0; cursor: pointer;">
-                        <strong>Make this course public</strong><br>
-                        <small class="text-muted">If checked, this course will be visible to other organizations and users.</small>
+                <div class="checkbox-row">
+                    <input type="checkbox" id="is_public" name="is_public" value="true" checked>
+                    <label for="is_public">
+                        Make this course public<br>
+                        <small class="hint">If checked, this course will be visible to other organizations and users.</small>
                     </label>
                 </div>
 
-                <div>
-                    <p>You can add some skills later on after creating the course.</p>
-                </div>
+                <p class="hint">You can add some skills later on after creating the course.</p>
 
-                <div style="margin-top: 20px; display: flex; gap: 10px;">
+                <div class="form-actions">
                     <button type="submit" class="btn btn-primary">
                         {% if course_to_edit %}Update Course{% else %}Save Course{% endif %}
                     </button>
-                    
                     {% if course_to_edit %}
                         <a href="/org_profile" style="text-decoration: none;">Cancel</a>
                     {% endif %}

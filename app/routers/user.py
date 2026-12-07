@@ -324,14 +324,11 @@ async def add_to_user_skills(
     # Manual conversion from string to list[Skill]
     try:
         skills_list = ast.literal_eval(essential_skills)
-        # Check
-        if isinstance(skills_list, list):
-            skills_list = skills_list
-        else:
-            print(f"Parsed_data not a valid list. Found type: {type(skills_list)}")
-            skills_list = []
+        if not isinstance(skills_list, list):
+            raise ValueError("Not a list")
     except (ValueError, SyntaxError):
-        skills_list = []
+        msg = urllib.parse.quote("Could not read the skills data for this role. Please try again.")
+        return RedirectResponse(url=f"{redirect_url}&error={msg}", status_code=status.HTTP_303_SEE_OTHER)
 
     updated_skill = False
     

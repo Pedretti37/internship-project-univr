@@ -45,3 +45,123 @@ summary {
     margin-bottom: 5px;
 }
 summary:hover { background: #e8ecef; }
+
+/* --- Course form --- */
+.course-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-group.full {
+    grid-column: 1 / -1;
+}
+
+.course-form label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.course-form input[type="text"],
+.course-form input[type="number"],
+.course-form input[type="date"],
+.course-form input[type="url"],
+.course-form select,
+.course-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px 12px;
+    font: inherit;
+    font-size: 0.95rem;
+    background: #fff;
+    border: 1px solid #ccd3db;
+    border-radius: 6px;
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.course-form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.course-form input:focus,
+.course-form select:focus,
+.course-form textarea:focus {
+    outline: none;
+    border-color: #2f3b4c;
+    box-shadow: 0 0 0 3px rgba(47, 59, 76, 0.15);
+}
+
+.course-form .hint {
+    font-size: 0.8rem;
+    color: #6c757d;
+}
+
+.checkbox-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px;
+    background: #f8f9fa;
+    border: 1px solid #e0e6ed;
+    border-radius: 8px;
+}
+
+.checkbox-row input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    margin-top: 3px;
+    cursor: pointer;
+}
+
+.checkbox-row label {
+    cursor: pointer;
+    margin: 0;
+}
+
+.form-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+@media (max-width: 600px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.analysis-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.analysis-header h2 {
+    margin: 0;
+}
+
+.analysis-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.analysis-actions form {
+    margin: 0;
+}
