@@ -47,17 +47,19 @@ def change_password_user(user: User, new_pw: str) -> bool:
         return False
 
 ### --- Update User Profile --- ###
-def update_user(user: User):
+def update_user(user: User) -> bool:
     path = get_json_path(user.username)
     
     if not os.path.exists(path):
-        return
+        return False
 
     try:
         with open(path, "w", encoding="utf-8") as f:
             json.dump(user.model_dump(), f, indent=4)
+        return True
     except Exception as e:
-        print(f"Error updating user: {e}")
+        # print(f"Error updating user: {e}")
+        return False
 
 ### --- Get USER --- ###
 def get_user_by_username(username: str) -> User | None:
@@ -78,10 +80,10 @@ def get_users_by_usernames(usernames_list: list[str]) -> list[User]:
             if user is not None:
                 found_users.append(user)
             else:
-                print(f"❌ Error with user '{username}'")
+                print(f"Error with user '{username}'")
                 
         except ValueError as e:
-            print(f"❌ Error with user '{username}': {e}")
+            print(f"Error with user '{username}': {e}")
             continue
             
     return found_users

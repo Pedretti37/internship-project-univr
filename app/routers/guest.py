@@ -23,6 +23,17 @@ async def role_list_guest(request: Request, search: str = Form(...)):
 
     language = "en"
     role_list = escoAPI.get_esco_occupations_list(role, language=language, limit=10)
+    if not role_list:
+        msg = f"No roles found for '{role}'. Please try another search."
+        return templates.TemplateResponse(
+            request=request,
+            name="guest_home.html", 
+            context={
+                "results": [],
+                "last_search": search,
+                "error_message": msg
+            }
+        )
 
     return templates.TemplateResponse(
         request=request,

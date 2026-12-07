@@ -28,17 +28,19 @@ def create_organization(org: Organization):
     return org
 
 ### --- CRUD: Update & Manage --- ###
-def update_org(org: Organization):
+def update_org(org: Organization) -> bool:
     path = get_json_path(org.orgname)
     
     if not os.path.exists(path):
-        return
+        return False
 
     try:
         with open(path, "w", encoding="utf-8") as f:
             f.write(org.model_dump_json(indent=4))
+            return True
     except Exception as e:
-        print(f"Error updating organization: {e}")
+        # print(f"Error updating organization: {e}")
+        return False
 
 def change_password_org(org: Organization, new_pw: str) -> bool:
     path = get_json_path(org.orgname)
@@ -117,14 +119,16 @@ def get_inv_by_id(id: str) -> Invitation | None:
         return None
 
 ### --- Update Invitation --- ###
-def update_invitation(inv: Invitation):
+def update_invitation(inv: Invitation) -> bool:
     path = get_inv_json_path(inv.id)
     
     if not os.path.exists(path):
-        return
+        return False
 
     try:
         with open(path, "w", encoding="utf-8") as f:
             f.write(inv.model_dump_json(indent=4))
+            return True
     except Exception as e:
-        print(f"Error updating invitation: {e}")
+        # print(f"Error updating invitation: {e}")
+        return False

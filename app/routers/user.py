@@ -112,10 +112,16 @@ async def user_home(
     if role_search and role_search.strip():
         role_search = role_search.title().strip()
         role_list = escoAPI.get_esco_occupations_list(role_search, language="en", limit=10)
+        if not role_list:
+            msg = urllib.parse.quote(f"No occupations found for '{role_search}'.")
+            return RedirectResponse(url=f"/user_home?warning={msg}", status_code=status.HTTP_303_SEE_OTHER)
     
     if skill_search and skill_search.strip():
         skill_search = skill_search.title().strip()
         skill_list = escoAPI.get_esco_skills_list(skill_search, language="en", limit=10)
+        if not skill_list:
+            msg = urllib.parse.quote(f"No skills found for '{skill_search}' or there was a connection error.")
+            return RedirectResponse(url=f"/user_home?warning={msg}", status_code=status.HTTP_303_SEE_OTHER)
 
     managed_projects = []
     if user.level == 'manager' and user.organization:
@@ -296,7 +302,11 @@ async def add_to_user_target_roles(
 
     if not already_exists:
         user.target_roles.append(role_object)
-        crud_user.update_user(user)
+        update = crud_user.update_user(user)
+        if not update:
+            msg = urllib.parse.quote("Failed to add target role.")
+            redirect_url += f"&error={msg}"
+            return RedirectResponse(url=redirect_url, status_code=status.HTTP_303_SEE_OTHER)
         msg = urllib.parse.quote("Target role added successfully!")
         redirect_url += f"&success={msg}"
         return RedirectResponse(url=redirect_url, status_code=status.HTTP_303_SEE_OTHER)
@@ -364,7 +374,11 @@ async def add_to_user_skills(
         redirect_url += f"&role_search={encoded_search}"
 
     if updated_skill:
-        crud_user.update_user(user)
+        update = crud_user.update_user(user)
+        if not update:
+            msg = urllib.parse.quote("Failed to update role skills.")
+            redirect_url += f"&error={msg}"
+            return RedirectResponse(url=redirect_url, status_code=status.HTTP_303_SEE_OTHER)
         msg = urllib.parse.quote("Role skills successfully added or updated in your profile!")
         redirect_url += f"&success={msg}"
         return RedirectResponse(url=redirect_url, status_code=status.HTTP_303_SEE_OTHER)
@@ -416,7 +430,10 @@ async def add_single_skill(
         user.individual_skills.append(new_skill)
         message_text = f"Skill \"{new_skill.name}\" added to your profile!"
 
-    crud_user.update_user(user)
+    update = crud_user.update_user(user)
+    if not update:
+        msg = urllib.parse.quote("Failed to add skill.")
+        return RedirectResponse(url=f"/user_home?{search_query}error={msg}", status_code=status.HTTP_303_SEE_OTHER)
 
     msg = urllib.parse.quote(message_text)
 
@@ -466,8 +483,9 @@ async def details_page(
     
     selected_role = escoAPI.get_single_role_details(uri, language="en")
 
-    if not selected_role:
-        return RedirectResponse(url="/user_home", status_code=status.HTTP_303_SEE_OTHER)
+    if not selected_role or selected_role is None:
+        msg = urllib.parse.quote("Could not fetch details for the selected role. Please try again.")
+        return RedirectResponse(url=f"/user_home?error={msg}", status_code=status.HTTP_303_SEE_OTHER) 
 
     toast_msg = success or warning or error
     toast_type = "success" if success else ("warning" if warning else ("error" if error else None))
@@ -502,7 +520,10 @@ async def delete_target_role(
     
     user.target_roles = new_target_list
 
-    crud_user.update_user(user)
+    update = crud_user.update_user(user)
+    if not update:
+        msg = urllib.parse.quote("Failed to delete target role.")
+        return RedirectResponse(url=f"/user_profile?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
 
     return RedirectResponse(url="/user_profile", status_code=status.HTTP_303_SEE_OTHER)
 
@@ -523,7 +544,10 @@ async def delete_user_skill(
     
     user.individual_skills = new_skills_list
 
-    crud_user.update_user(user)
+    update = crud_user.update_user(user)
+    if not update:
+        msg = urllib.parse.quote("Failed to delete skill.")
+        return RedirectResponse(url=f"/user_profile?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
 
     return RedirectResponse(url="/user_profile", status_code=status.HTTP_303_SEE_OTHER)
 
@@ -566,7 +590,10 @@ async def forecast_gap_courses(
         })
     
     updated_user = crud_skill_models.skill_gap_user(user, user.target_roles)
-    crud_user.update_user(updated_user)
+    update = crud_user.update_user(updated_user)
+    if not update:
+        msg = urllib.parse.quote("Failed to update skill gap.")
+        return RedirectResponse(url=f"/user_profile?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
 
     # Course recommendation
     all_missing_skills = {}
@@ -614,7 +641,10 @@ async def accept_invitation(
     
     if not user.organization:
         user.organization = orgname
-        crud_user.update_user(user)
+        update = crud_user.update_user(user)
+        if not update:
+            msg = urllib.parse.quote("Failed to join organization.")
+            return RedirectResponse(url=f"/user_profile?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
     else:
         msg = urllib.parse.quote(f"You are already in an organization!")
         return RedirectResponse(url=f"/user_profile?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
@@ -634,9 +664,15 @@ async def accept_invitation(
     inv = crud_org.get_inv_by_id(inv_id)
     if inv:
         inv.status = "accepted"
-        crud_org.update_invitation(inv)
+        update = crud_org.update_invitation(inv)
+        if not update:
+            msg = urllib.parse.quote("Failed to accept invitation.")
+            return RedirectResponse(url=f"/user_profile?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
 
-    crud_org.update_org(org)
+    update = crud_org.update_org(org)
+    if not update:
+        msg = urllib.parse.quote("Failed to join organization.")
+        return RedirectResponse(url=f"/user_profile?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
 
     msg = urllib.parse.quote(f"Welcome to {orgname}!")
     return RedirectResponse(url=f"/user_profile?success={msg}", status_code=status.HTTP_303_SEE_OTHER)
@@ -653,7 +689,10 @@ async def decline_invitation(
     inv = crud_org.get_inv_by_id(inv_id)
     if inv:
         inv.status = "declined"
-        crud_org.update_invitation(inv)
+        update = crud_org.update_invitation(inv)
+        if not update:
+            msg = urllib.parse.quote("Failed to decline invitation.")
+            return RedirectResponse(url=f"/user_profile?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
 
     return RedirectResponse(url="/user_profile", status_code=status.HTTP_303_SEE_OTHER)
 
@@ -673,7 +712,10 @@ async def leave_org(
         return RedirectResponse(url=f"/user_profile?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
     
     user.organization = None
-    crud_user.update_user(user)
+    update = crud_user.update_user(user)
+    if not update:
+        msg = urllib.parse.quote("Failed to leave organization.")
+        return RedirectResponse(url=f"/user_profile?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
 
     if org.members and user.username in org.members:
         del org.members[user.username]
@@ -690,7 +732,10 @@ async def leave_org(
             if project.manager == user.username:
                 project.manager = "Unassigned"
 
-    crud_org.update_org(org)
+    update = crud_org.update_org(org)
+    if not update:
+        msg = urllib.parse.quote("Failed to leave organization.")
+        return RedirectResponse(url=f"/user_profile?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
 
     msg = urllib.parse.quote(f"You left '{org.name}'")
     return RedirectResponse(url=f"/user_profile?success={msg}", status_code=status.HTTP_303_SEE_OTHER)
@@ -806,7 +851,10 @@ async def confirm_skills_csv(
             updated = True
 
     if updated:
-        crud_user.update_user(user)
+        update = crud_user.update_user(user)
+        if not update:
+            msg = urllib.parse.quote("Failed to update user skills.")
+            return RedirectResponse(url=f"/user_profile?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
 
     return RedirectResponse(url="/user_profile", status_code=status.HTTP_303_SEE_OTHER)
 
@@ -862,7 +910,11 @@ async def create_project_submit(
     )
 
     org.projects.append(new_project)
-    crud_org.update_org(org)
+    update = crud_org.update_org(org)
+
+    if not update:
+        msg = urllib.parse.quote("Failed to create project.")
+        return RedirectResponse(url=f"/user_home?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
 
     if new_project in org.projects:
         success = f"Project '{name}' created successfully!"
@@ -901,6 +953,9 @@ async def view_project(
     if role_search and role_search.strip():
         role_search = role_search.title().strip()
         role_list = escoAPI.get_esco_occupations_list(role_search, language="en", limit=10)
+        if not role_list:
+            msg = urllib.parse.quote(f"No roles found for '{role_search}'. Please try another search.")
+            return RedirectResponse(url=f"/view_project/{project_id}?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
 
     toast_msg = success or error or warning
     toast_type = "success" if success else ("error" if error else ("warning" if warning else None))
@@ -953,8 +1008,9 @@ async def details_page(
 
     selected_role = escoAPI.get_single_role_details(uri, language="en")
 
-    if not selected_role:
-        return RedirectResponse(url="/user_home", status_code=status.HTTP_303_SEE_OTHER)
+    if not selected_role or selected_role is None:
+        msg = urllib.parse.quote("Could not fetch details for the selected role. Please try again.")
+        return RedirectResponse(url=f"/user_home?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
 
     toast_msg = success or warning or error
     toast_type = "success" if success else ("warning" if warning else ("error" if error else None))
@@ -1076,7 +1132,10 @@ async def project_add_role(
         return RedirectResponse(url="/user_home", status_code=status.HTTP_303_SEE_OTHER)
     
     if updated_target_role:
-        crud_org.update_org(org)
+        update = crud_org.update_org(org)
+        if not update:
+            msg = urllib.parse.quote("Failed to update project.")
+            return RedirectResponse(url=f"/user_home?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
 
     encoded_msg = urllib.parse.quote(toast_msg)
     return RedirectResponse(url=f"/manager/project/{project_id}?{toast_type}={encoded_msg}&role_search={encoded_search}", status_code=status.HTTP_303_SEE_OTHER)
@@ -1104,7 +1163,10 @@ async def delete_project_target_role(
                     break
 
     if role_removed:
-        crud_org.update_org(org)
+        update = crud_org.update_org(org)
+        if not update:
+            msg = urllib.parse.quote("Failed to update project.")
+            return RedirectResponse(url=f"/manager/project/{project_id}?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
 
     return RedirectResponse(url=f"/manager/project/{project_id}", status_code=status.HTTP_303_SEE_OTHER)
 
@@ -1136,9 +1198,13 @@ async def add_member_to_project(
     
     else:
         project.assigned_members.append(username_to_add)
-        crud_org.update_org(org)
-        msg = f"User '{username_to_add}' added to the project successfully!"
-        type_msg = "success"
+        update = crud_org.update_org(org)
+        if not update:
+            msg = f"Failed to add user '{username_to_add}' to the project."
+            type_msg = "error"
+        else:
+            msg = f"User '{username_to_add}' added to the project successfully!"
+            type_msg = "success"
 
     encoded_msg = urllib.parse.quote(msg)
     msg_type = "success" if type_msg == "success" else ("warning" if type_msg == "warning" else "error")
@@ -1195,7 +1261,10 @@ async def project_forecast_gap_courses(
     assigned_members = crud_user.get_users_by_usernames(project.assigned_members)
     updated_project = crud_skill_models.skill_gap_project(project, org.members)
     org.projects[project_index] = updated_project
-    crud_org.update_org(org)
+    update = crud_org.update_org(org)
+    if not update:
+        msg = urllib.parse.quote("Failed to calculate skill gap.")
+        return RedirectResponse(url=f"/manager/project/{project_id}?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
 
     # Course recommendation
     all_missing_skills = {}

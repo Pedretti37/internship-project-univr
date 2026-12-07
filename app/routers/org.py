@@ -212,6 +212,9 @@ async def org_profile(
     if skill_search and skill_search.strip():
         skill_search = skill_search.title().strip()
         skill_list = escoAPI.get_esco_skills_list(skill_search, language="en", limit=10)
+        if not skill_list:
+            msg = urllib.parse.quote(f"No skills found for '{skill_search}' or there was a connection error.")
+            return RedirectResponse(url=f"/org_profile?warning={msg}", status_code=status.HTTP_303_SEE_OTHER)
 
     # If course to edit
     course_to_edit = None
@@ -321,7 +324,10 @@ async def update_user_level(
 
     user.level = UserLevel(new_level) 
     
-    crud_user.update_user(user)
+    update = crud_user.update_user(user)
+    if not update:
+        msg = urllib.parse.quote("Failed to update user level.")
+        return RedirectResponse(url=f"/org_profile?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
 
     if new_level == 'manager':
         msg = urllib.parse.quote(f"{user.name} {user.surname} promoted to Manager!")
@@ -355,6 +361,9 @@ async def view_project(
     if role_search and role_search.strip():
         role_search = role_search.title().strip()
         role_list = escoAPI.get_esco_occupations_list(role_search, language="en", limit=10)
+        if not role_list:
+            msg = urllib.parse.quote(f"No occupations found for '{role_search}' or there was a connection error.")
+            return RedirectResponse(url=f"/org/project/{project_id}?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
 
     toast_msg = success or error or warning
     toast_type = "success" if success else ("error" if error else ("warning" if warning else None))
@@ -531,8 +540,10 @@ async def confirm_employee_skills(
             if username in org.members:
                 del org.members[username]
 
-    crud_org.update_org(org)
-
+    update = crud_org.update_org(org)
+    if not update:
+        msg = urllib.parse.quote("Failed to update skills. Please try again.")
+        return RedirectResponse(url=f"/org_profile?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
     msg = urllib.parse.quote("Skills processed successfully.")
     return RedirectResponse(url=f"/org_profile?success={msg}", status_code=status.HTTP_303_SEE_OTHER)
 
@@ -582,7 +593,11 @@ async def add_course(
         org.courses = []
 
     org.courses.append(new_course)
-    crud_org.update_org(org)
+    update = crud_org.update_org(org)
+
+    if not update:
+        msg = urllib.parse.quote("Failed to create course. Please try again.")
+        return RedirectResponse(url=f"/org_profile?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
 
     msg = urllib.parse.quote("Course created successfully! Now you can add skills.")
     return RedirectResponse(url=f"/org_profile?success={msg}", status_code=status.HTTP_303_SEE_OTHER)
@@ -600,7 +615,10 @@ async def toggle_course_visibility(
         if str(course.id) == course_id:
             # Switch state of visibility
             course.is_public = not course.is_public
-            crud_org.update_org(org)
+            update = crud_org.update_org(org)
+            if not update:
+                msg = urllib.parse.quote("Failed to update course visibility. Please try again.")
+                return RedirectResponse(url=f"/org_profile?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
             status_msg = "public" if course.is_public else "private"
             return RedirectResponse(
                 url=f"/org_profile?success=Course+is+now+{status_msg}", 
@@ -622,7 +640,10 @@ async def delete_course(
     org.courses = [c for c in org.courses if str(c.id) != course_id]
     
     if len(org.courses) < original_count:
-        crud_org.update_org(org)
+        update = crud_org.update_org(org)
+        if not update:
+            msg = urllib.parse.quote("Failed to delete course. Please try again.")
+            return RedirectResponse(url=f"/org_profile?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
         return RedirectResponse(url="/org_profile?success=Course+deleted+successfully", status_code=status.HTTP_303_SEE_OTHER)
         
     return RedirectResponse(url="/org_profile?error=Course+not+found", status_code=status.HTTP_303_SEE_OTHER)
@@ -655,7 +676,10 @@ async def edit_course(
             course.link = link
             course.medium_of_instruction = moi
             
-            crud_org.update_org(org)
+            update = crud_org.update_org(org)
+            if not update:
+                msg = urllib.parse.quote("Failed to update course. Please try again.")
+                return RedirectResponse(url=f"/org_profile?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
             return RedirectResponse(url="/org_profile?success=Course+updated+successfully", status_code=status.HTTP_303_SEE_OTHER)
 
     return RedirectResponse(url="/org_profile?error=Course+not+found", status_code=status.HTTP_303_SEE_OTHER)
@@ -707,7 +731,10 @@ async def add_skill_course(
         target_course.skills_covered.append(new_skill)
         msg = urllib.parse.quote(f"Skill '{name}' added successfully to the course.")
 
-    crud_org.update_org(org)
+    update = crud_org.update_org(org)
+    if not update:
+        msg = urllib.parse.quote("Failed to update skills. Please try again.")
+        return RedirectResponse(url=f"/org_profile?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
 
     redirect_url = f"/org_profile?course_id={course_id}&success={msg}"
     

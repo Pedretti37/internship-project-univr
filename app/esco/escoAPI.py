@@ -18,7 +18,7 @@ def get_single_role_details(uri: str, language: str) -> Role | None:
         details_resp = requests.get(f"{BASE_URL}/resource/occupation", params=details_params, headers=HEADERS)
         
         if details_resp.status_code != 200:
-            print(f"❌ ESCO API Error: {details_resp.status_code} per URI: {uri}")
+            # print(f"ESCO API Error: {details_resp.status_code} per URI: {uri}")
             return None
 
         # Obtain main details    
@@ -78,7 +78,7 @@ def get_single_role_details(uri: str, language: str) -> Role | None:
         )
 
     except Exception as e:
-        print(f"Exception fetching single details for {uri}: {e}")
+        # print(f"Exception fetching single details for {uri}: {e}")
         return None
 
 ### Main function to search and get details for occupations
@@ -86,13 +86,13 @@ def get_esco_occupations_list(keyword, language, limit=10):
     search_params = {'text': keyword, 'type': 'occupation', 'language': language, 'limit': limit}
     
     try:
-        # print(f"🔍 Searching ESCO for: {keyword}...")
+        # print(f"Searching ESCO for: {keyword}...")
         search_resp = requests.get(f"{BASE_URL}/search", params=search_params, headers=HEADERS)
         search_resp.raise_for_status()
         
         results = search_resp.json().get('_embedded', {}).get('results', [])
     except Exception as e:
-        print(f"Connection error during search: {e}")
+        # print(f"Connection error during search: {e}")
         return []
 
     if not results:
@@ -130,7 +130,8 @@ def get_esco_skill_uri_by_name(skill_name: str, language: str = 'en') -> str | N
             return results[0].get('uri')
             
     except Exception as e:
-        print(f"Error while searching for '{skill_name}': {e}")
+        # print(f"Error while searching for '{skill_name}': {e}")
+        return None
         
     return None 
 
@@ -139,13 +140,13 @@ def get_esco_skills_list(keyword, language, limit=10):
     search_params = {'text': keyword, 'type': 'skill', 'language': language, 'limit': limit}
     
     try:
-        # print(f"🔍 Searching ESCO for: {keyword}...")
+        # print(f"Searching ESCO for: {keyword}...")
         search_resp = requests.get(f"{BASE_URL}/search", params=search_params, headers=HEADERS)
         search_resp.raise_for_status()
         
         results = search_resp.json().get('_embedded', {}).get('results', [])
     except Exception as e:
-        print(f"Connection error during search: {e}")
+        # print(f"Connection error during search: {e}")
         return []
 
     if not results:
