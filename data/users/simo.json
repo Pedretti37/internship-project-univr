@@ -6,198 +6,709 @@
     "level": "manager",
     "target_roles": [
         {
-            "id": "7233",
-            "title": "marine mechanic",
-            "description": "Marine mechanics are in charge of the engines and mechanical parts of the vessel and replace defective equipment and parts. They communicate with other crew members on the operational level. Marine mechanics maintain and repair the engines and the other machinery of vessels such as boilers, generators and electrical equipment.",
+            "id": "2120",
+            "title": "mathematician",
+            "description": "Mathematicians study and deepen existing mathematical theories in order to expand the knowledge and find new paradigms within the field. They can apply this knowledge to challenges presented in engineering and scientific projects in order to assure that measurements, quantities, and mathematic laws prove their viability.",
             "essential_skills": [
                 {
-                    "uri": "http://data.europa.eu/esco/skill/68b6ef08-d823-489d-a95c-752ae6f6e6a7",
-                    "name": "read standard blueprints",
+                    "uri": "http://data.europa.eu/esco/skill/8316979b-df5a-4dc7-98ef-61ec6a10df84",
+                    "name": "conduct quantitative research",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/541c8568-1b37-4903-8655-222cc25f8158",
-                    "name": "apply vessel engine regulations",
-                    "level": 6
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/db3c8181-31b4-4950-bf0b-de01f93c372b",
-                    "name": "disassemble engines",
+                    "uri": "http://data.europa.eu/esco/skill/a9e6718b-b9d8-44c2-b06e-85ceed9d144c",
+                    "name": "use logical reasoning",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/cffc3e97-e942-4b13-a2f3-0bf4910c06d3",
-                    "name": "use technical documentation",
+                    "uri": "http://data.europa.eu/esco/skill/e72ce847-f7a9-40b8-ac66-ce291a2121de",
+                    "name": "study the relationships between quantities",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/9328d71d-e46c-47ff-b48a-af0da294d4f4",
-                    "name": "european classification of inland waterways",
+                    "uri": "http://data.europa.eu/esco/skill/4707da90-9cfc-46ca-8de0-38a0b7bfb137",
+                    "name": "think analytically",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/c6a0e8f4-ac0d-40b7-a594-86bf33c3e8dc",
-                    "name": "distinguish various types of ships",
+                    "uri": "http://data.europa.eu/esco/skill/cb304338-3a44-4b6f-802b-dfc6c64de109",
+                    "name": "scientific modelling",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/d30dac77-a21f-45e7-a9a1-36cc1529d287",
-                    "name": "unmoor vessels",
+                    "uri": "http://data.europa.eu/esco/skill/7a34b3d9-bd3b-4f4e-a0f6-f97439901cb7",
+                    "name": "apply scientific methods",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/53e864a7-c8ec-4193-a5d9-595c144330f1",
-                    "name": "clean parts of vessels",
+                    "uri": "http://data.europa.eu/esco/skill/4339176e-3acd-4f7f-a5d9-445bee3d23f2",
+                    "name": "mathematics",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/ed938748-60ae-4964-a657-ff2685ecc0d0",
-                    "name": "evaluate engine performance",
-                    "level": 3
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/16f22744-64f4-4798-8666-aea6d7d201fc",
-                    "name": "international waterways",
+                    "uri": "http://data.europa.eu/esco/skill/03b9b491-fc9b-4868-914a-bf7cd47b5041",
+                    "name": "create solutions to problems",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/1bc7c69b-4292-4592-b854-f48165a06082",
-                    "name": "repair engines",
+                    "uri": "http://data.europa.eu/esco/skill/55e910e4-736d-44cf-bfa9-b15adc5d91d2",
+                    "name": "algebra",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/c78456d8-9633-4639-ad36-5755628f596d",
-                    "name": "adhere to traffic regulations on inland waterways",
+                    "uri": "http://data.europa.eu/esco/skill/ed3f3dba-3a35-4ed5-b113-67f4d10ef4c8",
+                    "name": "scientific research methodology",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/d84ff2a1-aa27-44a8-8af0-317db8d3001b",
-                    "name": "national waterways",
+                    "uri": "http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833",
+                    "name": "statistics",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/755dd3c3-824a-4f39-9935-6f036a8e62b9",
-                    "name": "manage vessel control systems",
-                    "level": 5
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/6d330bed-8206-43b3-a34b-a41da15c8d73",
-                    "name": "repair vessel mechanical systems",
-                    "level": 5
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/09dcef82-f470-49b0-9fa7-795443c79a9d",
-                    "name": "prepare main engines for navigation operations",
-                    "level": 5
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/9a26b8b7-ec0f-46f8-a698-1f07cef1c5e3",
-                    "name": "ensure vessel compliance with regulations",
-                    "level": 5
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/a833fceb-c552-4a5c-a5cf-4163313995c9",
-                    "name": "prepare equipment for navigation operations",
-                    "level": 5
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/2bf28253-cf4a-4654-903f-170f3a350e03",
-                    "name": "execute safety assurance exercises",
-                    "level": 5
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/4a806285-13a0-495b-b383-c3990f8f7d4a",
-                    "name": "ensure integrity of hull",
-                    "level": 6
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/6122d586-5978-431f-8e7a-96e61fc1f3fc",
-                    "name": "wear appropriate protective gear",
-                    "level": 5
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/49026711-0f2d-42b3-8912-2b897ad05117",
-                    "name": "moor vessels",
-                    "level": 5
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/554a5829-7383-47cc-9cad-5f9f69de4a79",
-                    "name": "apply regulations on cargo transport operations",
-                    "level": 5
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/dd945f44-3f30-4a42-81b4-785b6c42401b",
-                    "name": "prevent damage to electrical devices on board",
-                    "level": 5
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/182915aa-3470-433a-9b12-347511befcde",
-                    "name": "maintain records of maintenance interventions",
-                    "level": 5
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/7d4d1dae-bcba-47e8-9409-ea52b02ce246",
-                    "name": "detect malfunctions in engines",
-                    "level": 5
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/5383a985-85f6-45ac-bb5a-1e4b48bb6e76",
-                    "name": "operate vessel engine room",
-                    "level": 6
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/d7ec90bb-487c-4318-911c-5c0b3e233619",
-                    "name": "distinguish ship construction methods",
-                    "level": 5
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/40d243e3-436d-4acc-9481-5d3acaf07665",
-                    "name": "vessel fuels",
-                    "level": 5
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/53a1a19b-8b61-481a-9791-70345fb6a335",
-                    "name": "communicate reports provided by passengers",
-                    "level": 5
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/e0b04224-52b4-44c4-9fae-26e9272dfe04",
-                    "name": "maintain vessel engine room",
-                    "level": 5
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/1a1a04b7-1d4c-414d-a791-7499ddb90a7f",
-                    "name": "functions of vessel deck equipment",
-                    "level": 5
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/962c3758-7fc8-4ee1-95b2-73b5efcd4684",
-                    "name": "inland waterway ship building",
-                    "level": 5
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/2ee670aa-c687-4ff7-92eb-0abc9b57e5f2",
-                    "name": "mechanics of vessels",
-                    "level": 5
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/5088c536-13fb-4b6b-85e7-4053578e1451",
-                    "name": "electrical systems used in transportation",
-                    "level": 5
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/f5fa2654-52cc-45d2-ac92-ac979dee5d12",
-                    "name": "engine components",
-                    "level": 5
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/efa141df-f382-418f-9121-bd88fd735669",
-                    "name": "mechanics",
+                    "uri": "http://data.europa.eu/esco/skill/31c69100-b612-4a61-8db5-fd314318854c",
+                    "name": "execute analytical mathematical calculations",
                     "level": 5
                 }
             ],
-            "id_full": "7233.9",
-            "uri": "http://data.europa.eu/esco/occupation/88589d68-b870-440e-8444-32e9935cbbbc"
+            "id_full": "2120.5",
+            "uri": "http://data.europa.eu/esco/occupation/72628f3a-fd49-499a-9741-870b0a1fcef2"
+        },
+        {
+            "id": "2511",
+            "title": "data scientist",
+            "description": "Data scientists find and interpret rich data sources, manage large amounts of data, merge data sources, ensure consistency of data-sets, and create visualisations to aid in understanding data. They build mathematical models using data, present and communicate data insights and findings to specialists and scientists in their team and if required, to a non-expert audience, and recommend ways to apply the data.",
+            "essential_skills": [
+                {
+                    "uri": "http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806",
+                    "name": "resource description framework query language",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
+                    "name": "data mining",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/a80fb090-63f4-4b05-83a5-2f090deb7757",
+                    "name": "manage data collection systems",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/9cf681c7-89ec-470c-b651-7fe03786f586",
+                    "name": "query languages",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/505e4ef3-7ce4-437d-b7b4-5c608f71c258",
+                    "name": "build recommender systems",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/348b74cd-49ce-4844-8bdf-ec188b497213",
+                    "name": "visual presentation techniques",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/b0a3bb25-a02f-43ed-ab1f-994fa66a424a",
+                    "name": "online analytical processing",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/696e3b5b-8b61-45af-ae4c-3ab700f197ec",
+                    "name": "information extraction",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/f9670490-8aa4-4540-b121-d440a8294aab",
+                    "name": "develop data processing applications",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/2daec0e6-f0c1-43e8-8178-aedba99130ec",
+                    "name": "establish data processes",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/6c08403c-a5bb-4868-b8c2-b7d039c0e511",
+                    "name": "design database scheme",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/50b100ea-74fd-4706-99db-3e4ca55e51b8",
+                    "name": "perform data cleansing",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5",
+                    "name": "data models",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/c544a9f3-5945-4b54-afed-de0697852817",
+                    "name": "report analysis results",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/c3e36d05-8ae8-447f-bb2b-6f9409f85389",
+                    "name": "deliver visual presentation of data",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/07889c08-7220-47c8-96f7-6068fbea00dc",
+                    "name": "normalise data",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833",
+                    "name": "statistics",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/93aaf65c-5aad-4e6f-a7ba-ce9bf7c0e6e6",
+                    "name": "information categorisation",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/31c69100-b612-4a61-8db5-fd314318854c",
+                    "name": "execute analytical mathematical calculations",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/713fb616-118e-40bc-9366-4a69879a49d5",
+                    "name": "implement data quality processes",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/79e29b8b-47d1-470d-b7b1-32506bfe7d9a",
+                    "name": "collect ICT data",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/1e77e42a-181f-4b48-8e74-201ce50ffc29",
+                    "name": "interpret current data",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/4a193795-fa63-414e-9f2e-bfdb3924571e",
+                    "name": "handle data samples",
+                    "level": 5
+                }
+            ],
+            "id_full": "2511.3",
+            "uri": "http://data.europa.eu/esco/occupation/258e46f9-0075-4a2e-adae-1ff0477e0f30"
+        },
+        {
+            "id": "2511",
+            "title": "computer scientist",
+            "description": "Computer scientists conduct research in computer and information science, directed toward greater knowledge and understanding of fundamental aspects of ICT phenomena. They write research reports and proposals. Computer scientists\u00a0also invent and design new approaches to computing technology, find innovative uses for existing technology and studies and solve complex problems in computing.",
+            "essential_skills": [
+                {
+                    "uri": "http://data.europa.eu/esco/skill/8316979b-df5a-4dc7-98ef-61ec6a10df84",
+                    "name": "conduct quantitative research",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/a7a14be2-78b5-4b4a-ba77-2658285e2756",
+                    "name": "apply reverse engineering",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/896563fc-6255-4419-89c2-ffed30159ad6",
+                    "name": "conduct research interview",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/a4c2aa71-086f-4a46-b481-2619673c9dfe",
+                    "name": "execute ICT user research activities",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/382c11ed-20d5-4ae7-b60e-15fec527fa6c",
+                    "name": "apply statistical analysis techniques",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/485cdafb-3c7f-4104-ab1c-773e6131a39a",
+                    "name": "conduct scholarly research",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/0d282d6e-8cb9-4339-8e7d-cfafed96b5ed",
+                    "name": "conduct literature research",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/ed3f3dba-3a35-4ed5-b113-67f4d10ef4c8",
+                    "name": "scientific research methodology",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/fa465db3-56e8-4b5d-a781-e2a313a4ed2d",
+                    "name": "conduct qualitative research",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/0ee7b0d6-db98-4785-9948-f2ef415d155a",
+                    "name": "write research proposals",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/a8b3957f-08b4-4a76-927d-0b2e3d0dbd39",
+                    "name": "synthesise research publications",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/31c69100-b612-4a61-8db5-fd314318854c",
+                    "name": "execute analytical mathematical calculations",
+                    "level": 5
+                }
+            ],
+            "id_full": "2511.1",
+            "uri": "http://data.europa.eu/esco/occupation/e3229e40-f571-4b26-baca-29edc8fe313e"
+        },
+        {
+            "id": "2512",
+            "title": "software developer",
+            "description": "Software developers implement or program all kinds of software systems based on specifications and designs by using programming languages, tools, and platforms.",
+            "essential_skills": [
+                {
+                    "uri": "http://data.europa.eu/esco/skill/be48353d-25c7-4f86-bea9-7b9e248fbc6e",
+                    "name": "interpret technical requirements",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/f28617ad-afdd-4041-814c-216153a38998",
+                    "name": "analyse software specifications",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+                    "name": "computer programming",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/6014921e-1d25-4039-adc2-04852d61880e",
+                    "name": "ICT debugging tools",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f",
+                    "name": "tools for software configuration management",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/d9e5349e-8791-49c2-8ba4-839fdd1606c2",
+                    "name": "define technical requirements",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/2522a6ce-3202-4ac8-9f5b-b9cb5a3a83a1",
+                    "name": "debug software",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/0b0335f3-0aa1-491e-895e-81fc8774a300",
+                    "name": "develop automated migration methods",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/797a4416-0b8d-44f3-8fcd-eb10bd0be6b4",
+                    "name": "develop software prototype",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/172020d1-e151-445b-8173-e2a5fb16fe51",
+                    "name": "utilise computer-aided software engineering tools",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/4fabca9a-7435-4f33-b1da-3cdb00340fdc",
+                    "name": "perform scientific research",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/925463a7-d51f-4d5b-9f79-4d28cf30acde",
+                    "name": "integrated development environment software",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/0e0c9c11-b39e-43cf-ba95-2fe646f5de64",
+                    "name": "identify customer requirements",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/59ea80e1-463a-4dba-82c6-d0b6d577d532",
+                    "name": "technical drawings",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388",
+                    "name": "project management",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/8b94aa1e-89c9-459d-b3b4-1dfab8dec2df",
+                    "name": "use software libraries",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/04dfd9fb-e0cf-40f6-96c6-9d2280c4347e",
+                    "name": "provide technical documentation",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/6a899482-8bcf-40ca-ae67-579a1cc467ab",
+                    "name": "manage engineering project",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/901105f8-3a08-453e-b1dc-23619e317fd3",
+                    "name": "create flowchart diagram",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/541561bc-510c-4a99-881c-2d8bf5a85462",
+                    "name": "use technical drawing software",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/2b7a79e5-84d8-4880-be66-3d9bb05bea17",
+                    "name": "use software design patterns",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/72a74f69-5cf1-43c5-99b9-62a444578919",
+                    "name": "engineering processes",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/209a5498-3449-4689-8ed9-bd08cab4fd78",
+                    "name": "engineering principles",
+                    "level": 5
+                }
+            ],
+            "id_full": "2512.3",
+            "uri": "http://data.europa.eu/esco/occupation/f2b15a0e-e65a-438a-affb-29b9d50b77d1"
+        },
+        {
+            "id": "2310",
+            "title": "computer science lecturer",
+            "description": "Computer science lecturers are subject professors, teachers, or lecturers who instruct students who have obtained an upper secondary education diploma in their own specialised field of study, computer science, which is predominantly academic in nature. They work with their university research assistants and university teaching assistants\u00a0for the preparation of lectures and of exams, grading papers and exams and leading review and feedback sessions for the students. They also conduct academic research in their field of computer science, publish their findings and liaise with other university colleagues.",
+            "essential_skills": [
+                {
+                    "uri": "http://data.europa.eu/esco/skill/0cd6dcf1-5778-42a5-b685-4d01ae4a4871",
+                    "name": "Common Lisp",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/14ced458-5f4b-495f-bd3d-9c240614bda0",
+                    "name": "Adobe Photoshop",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/04f1b938-d4d4-4cb1-a863-982af76b9d93",
+                    "name": "SAS language",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/def007fa-5fed-4a5f-91a2-b0d7e3db1be1",
+                    "name": "COBOL",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b",
+                    "name": "R",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787",
+                    "name": "computer science",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/4a466c62-db7d-4905-9a41-f23214810acb",
+                    "name": "GIMP (graphics editor software)",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/867137fb-ff1b-4ca3-99f3-cb6969aa2c68",
+                    "name": "TypeScript",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/0ccdfe98-f845-4598-84a1-3dca66e9d9a3",
+                    "name": "Ruby (computer programming)",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/c3a03c5a-c260-4c26-9b9a-873abb396f4d",
+                    "name": "MATLAB",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/034c29fa-c3ba-45ea-b8f3-bf8e3705e386",
+                    "name": "Erlang",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a",
+                    "name": "C#",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/42ed3bfb-1a01-4c8b-9758-fc6438865734",
+                    "name": "Smalltalk (computer programming)",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/ffddfc7c-a9dd-449f-9e96-882dc447c8b6",
+                    "name": "Scala",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/86f7126d-97fd-4da5-be96-d1cf6ecd54e6",
+                    "name": "Microsoft Visio",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/11f536f5-b0e2-46a6-95c1-bd765946604c",
+                    "name": "guarantee students' safety",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/0de61385-de6d-4146-ba32-1cc1bc102220",
+                    "name": "Lisp",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/8369ede5-4200-4a44-be2e-bc60ef959259",
+                    "name": "Microsoft Visual C++",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/b0ac313d-de44-4344-ada6-76d2177b6d92",
+                    "name": "Synfig",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/b633eb55-8f1f-4ae6-ab4c-2022ffe2cb7f",
+                    "name": "C++",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/b32e593b-cc7f-4f38-bf50-e69431ec7ada",
+                    "name": "demonstrate when teaching",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/be80acfc-b6f2-4411-9b8d-b19d9cd2556a",
+                    "name": "Swift (computer programming)",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/59eb177a-2f30-4943-8b30-5f87dd51a80d",
+                    "name": "apply teaching strategies",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/000f1d3d-220f-4789-9c0a-cc742521fb02",
+                    "name": "Haskell",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+                    "name": "computer programming",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/85038d57-1fdd-40de-b908-2c005545a8c3",
+                    "name": "SketchBook Pro",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/58d7a289-dafd-4363-833f-d1dc4140885e",
+                    "name": "APL",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/993b1e23-f2de-4bd8-b33f-f86dde1c8e9d",
+                    "name": "CoffeeScript",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/2f0a426f-3b95-455b-a872-ef6dee168114",
+                    "name": "compile course material",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/dcdd5ddf-82a6-4ac3-8edc-d4b23cae9a88",
+                    "name": "VBScript",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/e3ef4981-2cba-4b34-b273-728c3a33d04f",
+                    "name": "apply intercultural teaching strategies",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/56a7f561-1d55-43c9-9cd7-36a0a9bc6c50",
+                    "name": "ASP.NET",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/eb0e5615-1575-4a86-a1a2-7d39595033c5",
+                    "name": "ABAP",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/2bde42ae-e776-41c1-9ded-b07b30bfe985",
+                    "name": "Prolog (computer programming)",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389",
+                    "name": "Java (computer programming)",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/f0699875-51da-48d2-bc92-54b0749baef1",
+                    "name": "develop course outline",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/300d432b-f457-4cd3-9cb1-1858c7d14954",
+                    "name": "OpenEdge Advanced Business Language",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/a71577b2-7550-4222-88ee-dcbd2d881516",
+                    "name": "graphics editor software",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/e8b89eb6-51e8-4c3a-babb-88b2e110376b",
+                    "name": "Pascal (computer programming)",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/bb99af26-71ff-4dca-bde7-1eb1f6194426",
+                    "name": "SAP R3",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/918f5211-b99f-4b29-9a34-6e475583ef55",
+                    "name": "write work-related reports",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/52cf3037-ab53-4806-85ed-7fd21ea7f6a1",
+                    "name": "Groovy",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+                    "name": "Python (computer programming)",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/d56fc2b5-4b0a-4e7e-9bde-a33736f6ff18",
+                    "name": "Scratch (computer programming)",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/401eb8d8-6daa-4f8b-90ad-60afc71eb4f8",
+                    "name": "Perl",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/9973a5a2-7822-4161-99e9-95c781eb63f8",
+                    "name": "Objective-C",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/a4d336a6-9ffd-402a-91cc-f359716ba4e0",
+                    "name": "ML (computer programming)",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/b820c9de-4d00-4e79-9af9-33f26044ff42",
+                    "name": "teach computer science",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/27b913f0-3c52-448b-ad27-fc6ef08fb326",
+                    "name": "Adobe Illustrator",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/13bdd41a-2a18-441f-96db-41252c519413",
+                    "name": "Visual Studio .NET",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/47b9bbcf-356c-4782-83a4-7f5a1b2b51a3",
+                    "name": "Assembly (computer programming)",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/ed57378a-2b27-4d80-8701-124e559cf17d",
+                    "name": "liaise with educational staff",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/cedd0710-62ae-4ff4-89ae-ac52375f86ec",
+                    "name": "perform classroom management",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/20f57a7f-b90e-4403-8c77-5ddd89b5835b",
+                    "name": "prepare lesson content",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/6fe019dd-027f-45f3-b19c-d27f7ae00980",
+                    "name": "assess students",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/edff6d20-660d-4d33-b412-9a5b664a14be",
+                    "name": "curriculum objectives",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/b9bb1f03-15e2-4079-943e-7e483b21725b",
+                    "name": "give constructive feedback",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/36fe44b2-af36-4467-9be8-601e64b3dbc7",
+                    "name": "liaise with educational support staff",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/f632251a-4078-4546-b19f-7ef528d08325",
+                    "name": "use IT tools",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/7530bc44-f09d-4dd2-8911-92b98333e442",
+                    "name": "assist students with equipment",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/23ac233d-84ad-4517-b0f5-8ca19ba2614e",
+                    "name": "monitor developments in field of expertise",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/ddc3119d-1d6e-4324-9125-a3380d299ac5",
+                    "name": "computer technology",
+                    "level": 5
+                }
+            ],
+            "id_full": "2310.1.11",
+            "uri": "http://data.europa.eu/esco/occupation/c3b82711-273d-4fa8-8de7-0ac3d99c16fc"
         }
     ],
     "individual_skills": [
@@ -224,196 +735,721 @@
     ],
     "skill_gap": [
         {
-            "role_id": "7233",
-            "role_title": "marine mechanic",
+            "role_id": "2120",
+            "role_title": "mathematician",
             "match_score": 0,
-            "total_required": 37,
+            "total_required": 12,
             "matching_skills": [],
             "partially_matching_skills": [],
             "missing_skills": [
                 {
-                    "uri": "http://data.europa.eu/esco/skill/68b6ef08-d823-489d-a95c-752ae6f6e6a7",
-                    "name": "read standard blueprints",
+                    "uri": "http://data.europa.eu/esco/skill/8316979b-df5a-4dc7-98ef-61ec6a10df84",
+                    "name": "conduct quantitative research",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/541c8568-1b37-4903-8655-222cc25f8158",
-                    "name": "apply vessel engine regulations",
-                    "level": 6
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/db3c8181-31b4-4950-bf0b-de01f93c372b",
-                    "name": "disassemble engines",
+                    "uri": "http://data.europa.eu/esco/skill/a9e6718b-b9d8-44c2-b06e-85ceed9d144c",
+                    "name": "use logical reasoning",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/cffc3e97-e942-4b13-a2f3-0bf4910c06d3",
-                    "name": "use technical documentation",
+                    "uri": "http://data.europa.eu/esco/skill/e72ce847-f7a9-40b8-ac66-ce291a2121de",
+                    "name": "study the relationships between quantities",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/9328d71d-e46c-47ff-b48a-af0da294d4f4",
-                    "name": "european classification of inland waterways",
+                    "uri": "http://data.europa.eu/esco/skill/4707da90-9cfc-46ca-8de0-38a0b7bfb137",
+                    "name": "think analytically",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/c6a0e8f4-ac0d-40b7-a594-86bf33c3e8dc",
-                    "name": "distinguish various types of ships",
+                    "uri": "http://data.europa.eu/esco/skill/cb304338-3a44-4b6f-802b-dfc6c64de109",
+                    "name": "scientific modelling",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/d30dac77-a21f-45e7-a9a1-36cc1529d287",
-                    "name": "unmoor vessels",
+                    "uri": "http://data.europa.eu/esco/skill/7a34b3d9-bd3b-4f4e-a0f6-f97439901cb7",
+                    "name": "apply scientific methods",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/53e864a7-c8ec-4193-a5d9-595c144330f1",
-                    "name": "clean parts of vessels",
+                    "uri": "http://data.europa.eu/esco/skill/4339176e-3acd-4f7f-a5d9-445bee3d23f2",
+                    "name": "mathematics",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/ed938748-60ae-4964-a657-ff2685ecc0d0",
-                    "name": "evaluate engine performance",
-                    "level": 3
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/16f22744-64f4-4798-8666-aea6d7d201fc",
-                    "name": "international waterways",
+                    "uri": "http://data.europa.eu/esco/skill/03b9b491-fc9b-4868-914a-bf7cd47b5041",
+                    "name": "create solutions to problems",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/1bc7c69b-4292-4592-b854-f48165a06082",
-                    "name": "repair engines",
+                    "uri": "http://data.europa.eu/esco/skill/55e910e4-736d-44cf-bfa9-b15adc5d91d2",
+                    "name": "algebra",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/c78456d8-9633-4639-ad36-5755628f596d",
-                    "name": "adhere to traffic regulations on inland waterways",
+                    "uri": "http://data.europa.eu/esco/skill/ed3f3dba-3a35-4ed5-b113-67f4d10ef4c8",
+                    "name": "scientific research methodology",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/d84ff2a1-aa27-44a8-8af0-317db8d3001b",
-                    "name": "national waterways",
+                    "uri": "http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833",
+                    "name": "statistics",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/755dd3c3-824a-4f39-9935-6f036a8e62b9",
-                    "name": "manage vessel control systems",
+                    "uri": "http://data.europa.eu/esco/skill/31c69100-b612-4a61-8db5-fd314318854c",
+                    "name": "execute analytical mathematical calculations",
+                    "level": 5
+                }
+            ]
+        },
+        {
+            "role_id": "2511",
+            "role_title": "data scientist",
+            "match_score": 0,
+            "total_required": 23,
+            "matching_skills": [],
+            "partially_matching_skills": [],
+            "missing_skills": [
+                {
+                    "uri": "http://data.europa.eu/esco/skill/99207709-d076-4cce-ba38-e90d3bb28806",
+                    "name": "resource description framework query language",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/6d330bed-8206-43b3-a34b-a41da15c8d73",
-                    "name": "repair vessel mechanical systems",
+                    "uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
+                    "name": "data mining",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/09dcef82-f470-49b0-9fa7-795443c79a9d",
-                    "name": "prepare main engines for navigation operations",
+                    "uri": "http://data.europa.eu/esco/skill/a80fb090-63f4-4b05-83a5-2f090deb7757",
+                    "name": "manage data collection systems",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/9a26b8b7-ec0f-46f8-a698-1f07cef1c5e3",
-                    "name": "ensure vessel compliance with regulations",
+                    "uri": "http://data.europa.eu/esco/skill/9cf681c7-89ec-470c-b651-7fe03786f586",
+                    "name": "query languages",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/a833fceb-c552-4a5c-a5cf-4163313995c9",
-                    "name": "prepare equipment for navigation operations",
+                    "uri": "http://data.europa.eu/esco/skill/505e4ef3-7ce4-437d-b7b4-5c608f71c258",
+                    "name": "build recommender systems",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/2bf28253-cf4a-4654-903f-170f3a350e03",
-                    "name": "execute safety assurance exercises",
+                    "uri": "http://data.europa.eu/esco/skill/348b74cd-49ce-4844-8bdf-ec188b497213",
+                    "name": "visual presentation techniques",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/4a806285-13a0-495b-b383-c3990f8f7d4a",
-                    "name": "ensure integrity of hull",
-                    "level": 6
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/6122d586-5978-431f-8e7a-96e61fc1f3fc",
-                    "name": "wear appropriate protective gear",
+                    "uri": "http://data.europa.eu/esco/skill/b0a3bb25-a02f-43ed-ab1f-994fa66a424a",
+                    "name": "online analytical processing",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/49026711-0f2d-42b3-8912-2b897ad05117",
-                    "name": "moor vessels",
+                    "uri": "http://data.europa.eu/esco/skill/696e3b5b-8b61-45af-ae4c-3ab700f197ec",
+                    "name": "information extraction",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/554a5829-7383-47cc-9cad-5f9f69de4a79",
-                    "name": "apply regulations on cargo transport operations",
+                    "uri": "http://data.europa.eu/esco/skill/f9670490-8aa4-4540-b121-d440a8294aab",
+                    "name": "develop data processing applications",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/dd945f44-3f30-4a42-81b4-785b6c42401b",
-                    "name": "prevent damage to electrical devices on board",
+                    "uri": "http://data.europa.eu/esco/skill/2daec0e6-f0c1-43e8-8178-aedba99130ec",
+                    "name": "establish data processes",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/182915aa-3470-433a-9b12-347511befcde",
-                    "name": "maintain records of maintenance interventions",
+                    "uri": "http://data.europa.eu/esco/skill/6c08403c-a5bb-4868-b8c2-b7d039c0e511",
+                    "name": "design database scheme",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/7d4d1dae-bcba-47e8-9409-ea52b02ce246",
-                    "name": "detect malfunctions in engines",
+                    "uri": "http://data.europa.eu/esco/skill/50b100ea-74fd-4706-99db-3e4ca55e51b8",
+                    "name": "perform data cleansing",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/5383a985-85f6-45ac-bb5a-1e4b48bb6e76",
-                    "name": "operate vessel engine room",
-                    "level": 6
-                },
-                {
-                    "uri": "http://data.europa.eu/esco/skill/d7ec90bb-487c-4318-911c-5c0b3e233619",
-                    "name": "distinguish ship construction methods",
+                    "uri": "http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5",
+                    "name": "data models",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/40d243e3-436d-4acc-9481-5d3acaf07665",
-                    "name": "vessel fuels",
+                    "uri": "http://data.europa.eu/esco/skill/c544a9f3-5945-4b54-afed-de0697852817",
+                    "name": "report analysis results",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/53a1a19b-8b61-481a-9791-70345fb6a335",
-                    "name": "communicate reports provided by passengers",
+                    "uri": "http://data.europa.eu/esco/skill/c3e36d05-8ae8-447f-bb2b-6f9409f85389",
+                    "name": "deliver visual presentation of data",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/e0b04224-52b4-44c4-9fae-26e9272dfe04",
-                    "name": "maintain vessel engine room",
+                    "uri": "http://data.europa.eu/esco/skill/07889c08-7220-47c8-96f7-6068fbea00dc",
+                    "name": "normalise data",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/1a1a04b7-1d4c-414d-a791-7499ddb90a7f",
-                    "name": "functions of vessel deck equipment",
+                    "uri": "http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833",
+                    "name": "statistics",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/962c3758-7fc8-4ee1-95b2-73b5efcd4684",
-                    "name": "inland waterway ship building",
+                    "uri": "http://data.europa.eu/esco/skill/93aaf65c-5aad-4e6f-a7ba-ce9bf7c0e6e6",
+                    "name": "information categorisation",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/2ee670aa-c687-4ff7-92eb-0abc9b57e5f2",
-                    "name": "mechanics of vessels",
+                    "uri": "http://data.europa.eu/esco/skill/31c69100-b612-4a61-8db5-fd314318854c",
+                    "name": "execute analytical mathematical calculations",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/5088c536-13fb-4b6b-85e7-4053578e1451",
-                    "name": "electrical systems used in transportation",
+                    "uri": "http://data.europa.eu/esco/skill/713fb616-118e-40bc-9366-4a69879a49d5",
+                    "name": "implement data quality processes",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/f5fa2654-52cc-45d2-ac92-ac979dee5d12",
-                    "name": "engine components",
+                    "uri": "http://data.europa.eu/esco/skill/79e29b8b-47d1-470d-b7b1-32506bfe7d9a",
+                    "name": "collect ICT data",
                     "level": 5
                 },
                 {
-                    "uri": "http://data.europa.eu/esco/skill/efa141df-f382-418f-9121-bd88fd735669",
-                    "name": "mechanics",
+                    "uri": "http://data.europa.eu/esco/skill/1e77e42a-181f-4b48-8e74-201ce50ffc29",
+                    "name": "interpret current data",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/4a193795-fa63-414e-9f2e-bfdb3924571e",
+                    "name": "handle data samples",
+                    "level": 5
+                }
+            ]
+        },
+        {
+            "role_id": "2511",
+            "role_title": "computer scientist",
+            "match_score": 1,
+            "total_required": 12,
+            "matching_skills": [],
+            "partially_matching_skills": [
+                {
+                    "skill": {
+                        "uri": "http://data.europa.eu/esco/skill/382c11ed-20d5-4ae7-b60e-15fec527fa6c",
+                        "name": "apply statistical analysis techniques",
+                        "level": 5
+                    },
+                    "user_level": 1
+                }
+            ],
+            "missing_skills": [
+                {
+                    "uri": "http://data.europa.eu/esco/skill/8316979b-df5a-4dc7-98ef-61ec6a10df84",
+                    "name": "conduct quantitative research",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/a7a14be2-78b5-4b4a-ba77-2658285e2756",
+                    "name": "apply reverse engineering",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/896563fc-6255-4419-89c2-ffed30159ad6",
+                    "name": "conduct research interview",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/a4c2aa71-086f-4a46-b481-2619673c9dfe",
+                    "name": "execute ICT user research activities",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/485cdafb-3c7f-4104-ab1c-773e6131a39a",
+                    "name": "conduct scholarly research",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/0d282d6e-8cb9-4339-8e7d-cfafed96b5ed",
+                    "name": "conduct literature research",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/ed3f3dba-3a35-4ed5-b113-67f4d10ef4c8",
+                    "name": "scientific research methodology",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/fa465db3-56e8-4b5d-a781-e2a313a4ed2d",
+                    "name": "conduct qualitative research",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/0ee7b0d6-db98-4785-9948-f2ef415d155a",
+                    "name": "write research proposals",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/a8b3957f-08b4-4a76-927d-0b2e3d0dbd39",
+                    "name": "synthesise research publications",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/31c69100-b612-4a61-8db5-fd314318854c",
+                    "name": "execute analytical mathematical calculations",
+                    "level": 5
+                }
+            ]
+        },
+        {
+            "role_id": "2512",
+            "role_title": "software developer",
+            "match_score": 4,
+            "total_required": 23,
+            "matching_skills": [
+                {
+                    "uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+                    "name": "computer programming",
+                    "level": 5
+                }
+            ],
+            "partially_matching_skills": [],
+            "missing_skills": [
+                {
+                    "uri": "http://data.europa.eu/esco/skill/be48353d-25c7-4f86-bea9-7b9e248fbc6e",
+                    "name": "interpret technical requirements",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/f28617ad-afdd-4041-814c-216153a38998",
+                    "name": "analyse software specifications",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/6014921e-1d25-4039-adc2-04852d61880e",
+                    "name": "ICT debugging tools",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f",
+                    "name": "tools for software configuration management",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/d9e5349e-8791-49c2-8ba4-839fdd1606c2",
+                    "name": "define technical requirements",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/2522a6ce-3202-4ac8-9f5b-b9cb5a3a83a1",
+                    "name": "debug software",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/0b0335f3-0aa1-491e-895e-81fc8774a300",
+                    "name": "develop automated migration methods",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/797a4416-0b8d-44f3-8fcd-eb10bd0be6b4",
+                    "name": "develop software prototype",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/172020d1-e151-445b-8173-e2a5fb16fe51",
+                    "name": "utilise computer-aided software engineering tools",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/4fabca9a-7435-4f33-b1da-3cdb00340fdc",
+                    "name": "perform scientific research",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/925463a7-d51f-4d5b-9f79-4d28cf30acde",
+                    "name": "integrated development environment software",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/0e0c9c11-b39e-43cf-ba95-2fe646f5de64",
+                    "name": "identify customer requirements",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/59ea80e1-463a-4dba-82c6-d0b6d577d532",
+                    "name": "technical drawings",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388",
+                    "name": "project management",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/8b94aa1e-89c9-459d-b3b4-1dfab8dec2df",
+                    "name": "use software libraries",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/04dfd9fb-e0cf-40f6-96c6-9d2280c4347e",
+                    "name": "provide technical documentation",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/6a899482-8bcf-40ca-ae67-579a1cc467ab",
+                    "name": "manage engineering project",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/901105f8-3a08-453e-b1dc-23619e317fd3",
+                    "name": "create flowchart diagram",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/541561bc-510c-4a99-881c-2d8bf5a85462",
+                    "name": "use technical drawing software",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/2b7a79e5-84d8-4880-be66-3d9bb05bea17",
+                    "name": "use software design patterns",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/72a74f69-5cf1-43c5-99b9-62a444578919",
+                    "name": "engineering processes",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/209a5498-3449-4689-8ed9-bd08cab4fd78",
+                    "name": "engineering principles",
+                    "level": 5
+                }
+            ]
+        },
+        {
+            "role_id": "2310",
+            "role_title": "computer science lecturer",
+            "match_score": 2,
+            "total_required": 62,
+            "matching_skills": [
+                {
+                    "uri": "http://data.europa.eu/esco/skill/21d2f96d-35f7-4e3f-9745-c533d2dd6e97",
+                    "name": "computer programming",
+                    "level": 5
+                }
+            ],
+            "partially_matching_skills": [
+                {
+                    "skill": {
+                        "uri": "http://data.europa.eu/esco/skill/ccd0a1d9-afda-43d9-b901-96344886e14d",
+                        "name": "Python (computer programming)",
+                        "level": 5
+                    },
+                    "user_level": 3
+                }
+            ],
+            "missing_skills": [
+                {
+                    "uri": "http://data.europa.eu/esco/skill/0cd6dcf1-5778-42a5-b685-4d01ae4a4871",
+                    "name": "Common Lisp",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/14ced458-5f4b-495f-bd3d-9c240614bda0",
+                    "name": "Adobe Photoshop",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/04f1b938-d4d4-4cb1-a863-982af76b9d93",
+                    "name": "SAS language",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/def007fa-5fed-4a5f-91a2-b0d7e3db1be1",
+                    "name": "COBOL",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/51586df8-1c46-4b47-8583-773cb63bf00b",
+                    "name": "R",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787",
+                    "name": "computer science",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/4a466c62-db7d-4905-9a41-f23214810acb",
+                    "name": "GIMP (graphics editor software)",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/867137fb-ff1b-4ca3-99f3-cb6969aa2c68",
+                    "name": "TypeScript",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/0ccdfe98-f845-4598-84a1-3dca66e9d9a3",
+                    "name": "Ruby (computer programming)",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/c3a03c5a-c260-4c26-9b9a-873abb396f4d",
+                    "name": "MATLAB",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/034c29fa-c3ba-45ea-b8f3-bf8e3705e386",
+                    "name": "Erlang",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/4c016b68-4116-468c-9dc6-42710c239e4a",
+                    "name": "C#",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/42ed3bfb-1a01-4c8b-9758-fc6438865734",
+                    "name": "Smalltalk (computer programming)",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/ffddfc7c-a9dd-449f-9e96-882dc447c8b6",
+                    "name": "Scala",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/86f7126d-97fd-4da5-be96-d1cf6ecd54e6",
+                    "name": "Microsoft Visio",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/11f536f5-b0e2-46a6-95c1-bd765946604c",
+                    "name": "guarantee students' safety",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/0de61385-de6d-4146-ba32-1cc1bc102220",
+                    "name": "Lisp",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/8369ede5-4200-4a44-be2e-bc60ef959259",
+                    "name": "Microsoft Visual C++",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/b0ac313d-de44-4344-ada6-76d2177b6d92",
+                    "name": "Synfig",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/b633eb55-8f1f-4ae6-ab4c-2022ffe2cb7f",
+                    "name": "C++",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/b32e593b-cc7f-4f38-bf50-e69431ec7ada",
+                    "name": "demonstrate when teaching",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/be80acfc-b6f2-4411-9b8d-b19d9cd2556a",
+                    "name": "Swift (computer programming)",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/59eb177a-2f30-4943-8b30-5f87dd51a80d",
+                    "name": "apply teaching strategies",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/000f1d3d-220f-4789-9c0a-cc742521fb02",
+                    "name": "Haskell",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/85038d57-1fdd-40de-b908-2c005545a8c3",
+                    "name": "SketchBook Pro",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/58d7a289-dafd-4363-833f-d1dc4140885e",
+                    "name": "APL",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/993b1e23-f2de-4bd8-b33f-f86dde1c8e9d",
+                    "name": "CoffeeScript",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/2f0a426f-3b95-455b-a872-ef6dee168114",
+                    "name": "compile course material",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/dcdd5ddf-82a6-4ac3-8edc-d4b23cae9a88",
+                    "name": "VBScript",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/e3ef4981-2cba-4b34-b273-728c3a33d04f",
+                    "name": "apply intercultural teaching strategies",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/56a7f561-1d55-43c9-9cd7-36a0a9bc6c50",
+                    "name": "ASP.NET",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/eb0e5615-1575-4a86-a1a2-7d39595033c5",
+                    "name": "ABAP",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/2bde42ae-e776-41c1-9ded-b07b30bfe985",
+                    "name": "Prolog (computer programming)",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/19a8293b-8e95-4de3-983f-77484079c389",
+                    "name": "Java (computer programming)",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/f0699875-51da-48d2-bc92-54b0749baef1",
+                    "name": "develop course outline",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/300d432b-f457-4cd3-9cb1-1858c7d14954",
+                    "name": "OpenEdge Advanced Business Language",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/a71577b2-7550-4222-88ee-dcbd2d881516",
+                    "name": "graphics editor software",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/e8b89eb6-51e8-4c3a-babb-88b2e110376b",
+                    "name": "Pascal (computer programming)",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/bb99af26-71ff-4dca-bde7-1eb1f6194426",
+                    "name": "SAP R3",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/918f5211-b99f-4b29-9a34-6e475583ef55",
+                    "name": "write work-related reports",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/52cf3037-ab53-4806-85ed-7fd21ea7f6a1",
+                    "name": "Groovy",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/d56fc2b5-4b0a-4e7e-9bde-a33736f6ff18",
+                    "name": "Scratch (computer programming)",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/401eb8d8-6daa-4f8b-90ad-60afc71eb4f8",
+                    "name": "Perl",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/9973a5a2-7822-4161-99e9-95c781eb63f8",
+                    "name": "Objective-C",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/a4d336a6-9ffd-402a-91cc-f359716ba4e0",
+                    "name": "ML (computer programming)",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/b820c9de-4d00-4e79-9af9-33f26044ff42",
+                    "name": "teach computer science",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/27b913f0-3c52-448b-ad27-fc6ef08fb326",
+                    "name": "Adobe Illustrator",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/13bdd41a-2a18-441f-96db-41252c519413",
+                    "name": "Visual Studio .NET",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/47b9bbcf-356c-4782-83a4-7f5a1b2b51a3",
+                    "name": "Assembly (computer programming)",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/ed57378a-2b27-4d80-8701-124e559cf17d",
+                    "name": "liaise with educational staff",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/cedd0710-62ae-4ff4-89ae-ac52375f86ec",
+                    "name": "perform classroom management",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/20f57a7f-b90e-4403-8c77-5ddd89b5835b",
+                    "name": "prepare lesson content",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/6fe019dd-027f-45f3-b19c-d27f7ae00980",
+                    "name": "assess students",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/edff6d20-660d-4d33-b412-9a5b664a14be",
+                    "name": "curriculum objectives",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/b9bb1f03-15e2-4079-943e-7e483b21725b",
+                    "name": "give constructive feedback",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/36fe44b2-af36-4467-9be8-601e64b3dbc7",
+                    "name": "liaise with educational support staff",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/f632251a-4078-4546-b19f-7ef528d08325",
+                    "name": "use IT tools",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/7530bc44-f09d-4dd2-8911-92b98333e442",
+                    "name": "assist students with equipment",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/23ac233d-84ad-4517-b0f5-8ca19ba2614e",
+                    "name": "monitor developments in field of expertise",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/ddc3119d-1d6e-4324-9125-a3380d299ac5",
+                    "name": "computer technology",
                     "level": 5
                 }
             ]

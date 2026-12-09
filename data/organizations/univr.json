@@ -160,5 +160,22 @@
             "created_at": "2026-11-13T10:17:37.812415Z"
         }
     ],
-    "courses": []
+    "courses": [
+        {
+            "id": "dfcd6580-de1f-4ff3-9536-79cf5b4a1868",
+            "title": "Prova",
+            "description": "Ciao",
+            "ects": null,
+            "format": null,
+            "link": null,
+            "duration_weeks": 0,
+            "start_date": null,
+            "medium_of_instruction": null,
+            "cost": 0.0,
+            "location": null,
+            "category": "University Course",
+            "is_public": true,
+            "skills_covered": []
+        }
+    ]
 }

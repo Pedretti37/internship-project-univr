@@ -332,7 +332,7 @@
                             <p>Duration (weeks): {{ course.duration_weeks }}</p>
                             <small>ECTS: {{ course.ects }}</small>
                             <p>Location: {{ course.location }}</p>
-                            <p>Link: {{ course.link }} </p>
+                            <p>Link: <a href="{{ course.link }}" target="_blank">{{ course.link }}</a> </p>
                             <p><small>Skills covered:</small></p>
                             <ul>
                                 {% for skill in course.skills_covered %}
