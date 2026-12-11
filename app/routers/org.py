@@ -294,7 +294,7 @@ async def invite_member(
         msg = "This user is already in your team."
         type = "warning"
     else:
-        invited = crud_org.create_invitation(org.orgname, user_to_invite.username)
+        invited = crud_org.create_invitation(org, user_to_invite.username)
         if invited:
             msg = f"Invitation sent to '{username_to_invite}' successfully!"
             type = "success"

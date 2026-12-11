@@ -1,10 +1,27 @@
 {
-    "name": "Duale Hochschule Baden-W\u00fcrttemberg",
+    "name": "Duale Hochschule Baden-Württemberg",
     "orgname": "dhbw",
     "hashed_password": "$argon2id$v=19$m=65536,t=3,p=4$VmptjfF+j5EyhnAuZexdyw$ZB9cJ/zlx3tdeM7hJRtxyfHDti3IFPnN3xPtT3FPL5I",
-    "members": {},
+    "members": {
+        "simo": [],
+        "mario": []
+    },
     "pending_members": {},
-    "projects": [],
+    "projects": [
+        {
+            "id": "41e1fa36-f303-4b6c-b408-4f2f9c4baf19",
+            "name": "Project One",
+            "description": "Software development: web application (Computer Science)",
+            "manager": "simo",
+            "assigned_members": [
+                "simo",
+                "mario"
+            ],
+            "target_roles": [],
+            "skill_gap": [],
+            "created_at": "2026-12-11T14:07:22.362353Z"
+        }
+    ],
     "courses": [
         {
             "id": "d02dffc6-1280-4a91-aea4-beeef54f4f53",
@@ -21,21 +38,21 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/21dfab2e-f954-49ab-8fb6-18cc98cf10bb",
-                "name": "geometry",
-                "level": 3
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/71a6ac5f-f220-4bdc-95b7-b1b2e640fec5",
-                "name": "teach mathematics",
-                "level": 3
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/59996d1a-f073-4563-a0fe-69d9542b8ce8",
-                "name": "lottery equipment",
-                "level": 3
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/21dfab2e-f954-49ab-8fb6-18cc98cf10bb",
+                    "name": "geometry",
+                    "level": 3
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/71a6ac5f-f220-4bdc-95b7-b1b2e640fec5",
+                    "name": "teach mathematics",
+                    "level": 3
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/59996d1a-f073-4563-a0fe-69d9542b8ce8",
+                    "name": "lottery equipment",
+                    "level": 3
+                }
             ]
         },
         {
@@ -53,21 +70,21 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/ee3b1553-2dc5-434b-8dcf-4ae3a40b3a48",
-                "name": "verify formal ICT specifications",
-                "level": 3
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/54924a2c-daca-40d3-9716-4b38ceb04f38",
-                "name": "algorithms",
-                "level": 3
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/8764d4b1-e069-44f2-8baa-fb1eee1850ec",
-                "name": "Oracle Application Development Framework",
-                "level": 3
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/ee3b1553-2dc5-434b-8dcf-4ae3a40b3a48",
+                    "name": "verify formal ICT specifications",
+                    "level": 3
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/54924a2c-daca-40d3-9716-4b38ceb04f38",
+                    "name": "algorithms",
+                    "level": 3
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/8764d4b1-e069-44f2-8baa-fb1eee1850ec",
+                    "name": "Oracle Application Development Framework",
+                    "level": 3
+                }
             ]
         },
         {
@@ -85,21 +102,21 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/54924a2c-daca-40d3-9716-4b38ceb04f38",
-                "name": "algorithms",
-                "level": 3
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5",
-                "name": "data models",
-                "level": 3
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/a056851d-4a8b-4007-b0f6-8224ca1ec1c2",
-                "name": "computational linguistics",
-                "level": 3
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/54924a2c-daca-40d3-9716-4b38ceb04f38",
+                    "name": "algorithms",
+                    "level": 3
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/fecf8a0d-62c4-4e71-9b03-0f4fc2ad7bf5",
+                    "name": "data models",
+                    "level": 3
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/a056851d-4a8b-4007-b0f6-8224ca1ec1c2",
+                    "name": "computational linguistics",
+                    "level": 3
+                }
             ]
         },
         {
@@ -117,21 +134,21 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
-                "name": "use object-oriented programming",
-                "level": 3
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/0cd07ad3-642c-4073-812f-3842dffcd920",
-                "name": "procedural law",
-                "level": 3
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/6014921e-1d25-4039-adc2-04852d61880e",
-                "name": "ICT debugging tools",
-                "level": 3
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+                    "name": "use object-oriented programming",
+                    "level": 3
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/0cd07ad3-642c-4073-812f-3842dffcd920",
+                    "name": "procedural law",
+                    "level": 3
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/6014921e-1d25-4039-adc2-04852d61880e",
+                    "name": "ICT debugging tools",
+                    "level": 3
+                }
             ]
         },
         {
@@ -149,26 +166,26 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388",
-                "name": "project management",
-                "level": 3
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/5bbaa0e6-0fd7-4df2-9db7-34f78b40dc34",
-                "name": "marketing management",
-                "level": 3
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/77786157-8482-4c8c-82c6-999b85073c4d",
-                "name": "teach intercultural communication methods",
-                "level": 3
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/a4346013-a967-4a58-a533-6b32ad1364c5",
-                "name": "data protection",
-                "level": 3
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388",
+                    "name": "project management",
+                    "level": 3
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/5bbaa0e6-0fd7-4df2-9db7-34f78b40dc34",
+                    "name": "marketing management",
+                    "level": 3
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/77786157-8482-4c8c-82c6-999b85073c4d",
+                    "name": "teach intercultural communication methods",
+                    "level": 3
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/a4346013-a967-4a58-a533-6b32ad1364c5",
+                    "name": "data protection",
+                    "level": 3
+                }
             ]
         },
         {
@@ -186,21 +203,21 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/0de365a1-ca10-4563-8fc9-3e5787c6990e",
-                "name": "sell consumer electronics",
-                "level": 3
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/294cf13e-4fdf-4cb8-bb6b-31b9da7f4819",
-                "name": "logic",
-                "level": 3
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/21dfab2e-f954-49ab-8fb6-18cc98cf10bb",
-                "name": "geometry",
-                "level": 3
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/0de365a1-ca10-4563-8fc9-3e5787c6990e",
+                    "name": "sell consumer electronics",
+                    "level": 3
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/294cf13e-4fdf-4cb8-bb6b-31b9da7f4819",
+                    "name": "logic",
+                    "level": 3
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/21dfab2e-f954-49ab-8fb6-18cc98cf10bb",
+                    "name": "geometry",
+                    "level": 3
+                }
             ]
         },
         {
@@ -218,16 +235,16 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/1ac80de2-ed02-4ce1-9739-cd4a84b835dc",
-                "name": "remove calculus, plaque and stains",
-                "level": 3
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/c9f4efcd-e16a-4515-a0cb-60c6c479853d",
-                "name": "actuarial science",
-                "level": 3
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/1ac80de2-ed02-4ce1-9739-cd4a84b835dc",
+                    "name": "remove calculus, plaque and stains",
+                    "level": 3
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/c9f4efcd-e16a-4515-a0cb-60c6c479853d",
+                    "name": "actuarial science",
+                    "level": 3
+                }
             ]
         },
         {
@@ -245,21 +262,21 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833",
-                "name": "statistics",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/382c11ed-20d5-4ae7-b60e-15fec527fa6c",
-                "name": "apply statistical analysis techniques",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/b758675a-b03b-4e4b-897c-57ca14b1a3d0",
-                "name": "probability theory",
-                "level": 5
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/7ee4c2ea-b349-4bd2-81a3-ec31475d4833",
+                    "name": "statistics",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/382c11ed-20d5-4ae7-b60e-15fec527fa6c",
+                    "name": "apply statistical analysis techniques",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/b758675a-b03b-4e4b-897c-57ca14b1a3d0",
+                    "name": "probability theory",
+                    "level": 5
+                }
             ]
         },
         {
@@ -277,21 +294,21 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/07d1dd29-4954-48f0-b807-6df53a7bceb2",
-                "name": "theories of personality",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/ee3b1553-2dc5-434b-8dcf-4ae3a40b3a48",
-                "name": "verify formal ICT specifications",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/29e20150-b7f0-46ef-8175-ff6f103bfb74",
-                "name": "commission set construction",
-                "level": 5
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/07d1dd29-4954-48f0-b807-6df53a7bceb2",
+                    "name": "theories of personality",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/ee3b1553-2dc5-434b-8dcf-4ae3a40b3a48",
+                    "name": "verify formal ICT specifications",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/29e20150-b7f0-46ef-8175-ff6f103bfb74",
+                    "name": "commission set construction",
+                    "level": 5
+                }
             ]
         },
         {
@@ -309,31 +326,31 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/172020d1-e151-445b-8173-e2a5fb16fe51",
-                "name": "utilise computer-aided software engineering tools",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/0f040ee7-075c-4986-9a6c-d20f846d69d6",
-                "name": "rail construction engineering",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/7193cb6d-8334-494f-86e5-21e6d03a47c3",
-                "name": "unified modelling language",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/78a74fd1-efc6-49dc-adb1-1b0fbe35c22c",
-                "name": "provide software testing documentation",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f",
-                "name": "tools for software configuration management",
-                "level": 5
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/172020d1-e151-445b-8173-e2a5fb16fe51",
+                    "name": "utilise computer-aided software engineering tools",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/0f040ee7-075c-4986-9a6c-d20f846d69d6",
+                    "name": "rail construction engineering",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/7193cb6d-8334-494f-86e5-21e6d03a47c3",
+                    "name": "unified modelling language",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/78a74fd1-efc6-49dc-adb1-1b0fbe35c22c",
+                    "name": "provide software testing documentation",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/9d2e926f-53d9-41f5-98f3-19dfaa687f3f",
+                    "name": "tools for software configuration management",
+                    "level": 5
+                }
             ]
         },
         {
@@ -351,26 +368,26 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/29fb0fb5-dfc4-4098-ac9b-3a712000f48f",
-                "name": "manage database",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
-                "name": "SQL",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/76ef6ed3-1658-4a1a-9593-204d799c6d0c",
-                "name": "NoSQL",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/6f993130-082b-4732-b62f-52cdf2096ad9",
-                "name": "use methods of logistical data analysis",
-                "level": 5
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/29fb0fb5-dfc4-4098-ac9b-3a712000f48f",
+                    "name": "manage database",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/598de5b0-5b58-4ea7-8058-a4bc4d18c742",
+                    "name": "SQL",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/76ef6ed3-1658-4a1a-9593-204d799c6d0c",
+                    "name": "NoSQL",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/6f993130-082b-4732-b62f-52cdf2096ad9",
+                    "name": "use methods of logistical data analysis",
+                    "level": 5
+                }
             ]
         },
         {
@@ -388,21 +405,21 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/2180bd8c-86de-4889-8165-adac902eee9d",
-                "name": "embedded systems",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/35f1be97-06c4-4367-a067-7e0e94f2fa70",
-                "name": "use digital device operating systems",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/da0795a7-6866-4afc-81ed-5e3aa398f058",
-                "name": "Czech",
-                "level": 5
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/2180bd8c-86de-4889-8165-adac902eee9d",
+                    "name": "embedded systems",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/35f1be97-06c4-4367-a067-7e0e94f2fa70",
+                    "name": "use digital device operating systems",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/da0795a7-6866-4afc-81ed-5e3aa398f058",
+                    "name": "Czech",
+                    "level": 5
+                }
             ]
         },
         {
@@ -420,26 +437,26 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/8088750d-8388-4170-a76f-48354c469c44",
-                "name": "cyber security",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/d32db06e-bd06-4415-a7ab-1b0ee68caa9a",
-                "name": "ICT encryption",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/e5b5053e-0ef6-4c4e-a3f2-42f955f4322c",
-                "name": "implement a firewall",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/902fb91c-3113-4004-9b4f-79aa86b638b7",
-                "name": "web application security threats",
-                "level": 5
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/8088750d-8388-4170-a76f-48354c469c44",
+                    "name": "cyber security",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/d32db06e-bd06-4415-a7ab-1b0ee68caa9a",
+                    "name": "ICT encryption",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/e5b5053e-0ef6-4c4e-a3f2-42f955f4322c",
+                    "name": "implement a firewall",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/902fb91c-3113-4004-9b4f-79aa86b638b7",
+                    "name": "web application security threats",
+                    "level": 5
+                }
             ]
         },
         {
@@ -457,16 +474,16 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/80130e9c-3ce8-4997-8467-c89f36967b83",
-                "name": "sell academic books",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/9b9662e0-100a-4314-9bdc-8146a7105c3d",
-                "name": "develop scientific research protocols",
-                "level": 7
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/80130e9c-3ce8-4997-8467-c89f36967b83",
+                    "name": "sell academic books",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/9b9662e0-100a-4314-9bdc-8146a7105c3d",
+                    "name": "develop scientific research protocols",
+                    "level": 7
+                }
             ]
         },
         {
@@ -484,16 +501,16 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/a1816dfd-dbdc-4499-bef3-ff81dd895b33",
-                "name": "industrial engineering",
-                "level": 3
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/9b9662e0-100a-4314-9bdc-8146a7105c3d",
-                "name": "develop scientific research protocols",
-                "level": 3
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/a1816dfd-dbdc-4499-bef3-ff81dd895b33",
+                    "name": "industrial engineering",
+                    "level": 3
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/9b9662e0-100a-4314-9bdc-8146a7105c3d",
+                    "name": "develop scientific research protocols",
+                    "level": 3
+                }
             ]
         },
         {
@@ -511,16 +528,16 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388",
-                "name": "project management",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/9b9662e0-100a-4314-9bdc-8146a7105c3d",
-                "name": "develop scientific research protocols",
-                "level": 5
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/7111b95d-0ce3-441a-9d92-4c75d05c4388",
+                    "name": "project management",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/9b9662e0-100a-4314-9bdc-8146a7105c3d",
+                    "name": "develop scientific research protocols",
+                    "level": 5
+                }
             ]
         },
         {
@@ -538,16 +555,16 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/b011c8b4-76e1-4bbc-8bb9-1d205e7b618a",
-                "name": "market analysis",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/2db2d9a8-298d-4d1a-a194-d3282e70d6cb",
-                "name": "evaluate project plans",
-                "level": 7
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/b011c8b4-76e1-4bbc-8bb9-1d205e7b618a",
+                    "name": "market analysis",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/2db2d9a8-298d-4d1a-a194-d3282e70d6cb",
+                    "name": "evaluate project plans",
+                    "level": 7
+                }
             ]
         },
         {
@@ -565,21 +582,21 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/3e40c7d0-0e36-4b33-bc33-0aa87eda0561",
-                "name": "electrical engineering",
-                "level": 3
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/61c81161-b732-4c47-aba5-9e554d9a853f",
-                "name": "integrated circuit types",
-                "level": 3
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/c3a03c5a-c260-4c26-9b9a-873abb396f4d",
-                "name": "MATLAB",
-                "level": 3
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/3e40c7d0-0e36-4b33-bc33-0aa87eda0561",
+                    "name": "electrical engineering",
+                    "level": 3
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/61c81161-b732-4c47-aba5-9e554d9a853f",
+                    "name": "integrated circuit types",
+                    "level": 3
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/c3a03c5a-c260-4c26-9b9a-873abb396f4d",
+                    "name": "MATLAB",
+                    "level": 3
+                }
             ]
         },
         {
@@ -597,21 +614,21 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/692ace70-7f97-4214-92bd-88f7637d8a44",
-                "name": "physics",
-                "level": 3
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/efa141df-f382-418f-9121-bd88fd735669",
-                "name": "mechanics",
-                "level": 3
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/38dbdfc4-427e-4fc8-b394-b00ec29dbe3a",
-                "name": "optics",
-                "level": 3
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/692ace70-7f97-4214-92bd-88f7637d8a44",
+                    "name": "physics",
+                    "level": 3
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/efa141df-f382-418f-9121-bd88fd735669",
+                    "name": "mechanics",
+                    "level": 3
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/38dbdfc4-427e-4fc8-b394-b00ec29dbe3a",
+                    "name": "optics",
+                    "level": 3
+                }
             ]
         },
         {
@@ -629,26 +646,26 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/f9e788df-d68a-4f92-92c7-80e135fc35ff",
-                "name": "ICT networking hardware",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/b9aad733-959a-4178-984f-53e4bd05b420",
-                "name": "maintain internet protocol configuration",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/0af062de-eb43-41e9-9b96-249e2cd22d26",
-                "name": "use markup languages",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777",
-                "name": "CSS",
-                "level": 5
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/f9e788df-d68a-4f92-92c7-80e135fc35ff",
+                    "name": "ICT networking hardware",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/b9aad733-959a-4178-984f-53e4bd05b420",
+                    "name": "maintain internet protocol configuration",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/0af062de-eb43-41e9-9b96-249e2cd22d26",
+                    "name": "use markup languages",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/e5d1f825-60ed-4bdd-872a-e748c387f777",
+                    "name": "CSS",
+                    "level": 5
+                }
             ]
         },
         {
@@ -666,26 +683,26 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/2857540c-180b-4208-9127-e94a01871966",
-                "name": "align software with system architectures",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/b535516b-9f8a-4c29-b6aa-a0a4561e1086",
-                "name": "call quality assurance management",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4",
-                "name": "DevOps",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/95ee5e38-5c1e-4cd2-a21d-6921390025a9",
-                "name": "usability engineering",
-                "level": 7
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/2857540c-180b-4208-9127-e94a01871966",
+                    "name": "align software with system architectures",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/b535516b-9f8a-4c29-b6aa-a0a4561e1086",
+                    "name": "call quality assurance management",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/f0de4973-0a70-4644-8fd4-3a97080476f4",
+                    "name": "DevOps",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/95ee5e38-5c1e-4cd2-a21d-6921390025a9",
+                    "name": "usability engineering",
+                    "level": 7
+                }
             ]
         },
         {
@@ -703,16 +720,16 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/db54a4d7-9ea9-4c3d-9bd9-9169e6c1fb4f",
-                "name": "change power distribution systems",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/9d1b08b3-ba1e-41f6-a466-1ac1e62eb5f0",
-                "name": "conduct ICT code review",
-                "level": 7
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/db54a4d7-9ea9-4c3d-9bd9-9169e6c1fb4f",
+                    "name": "change power distribution systems",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/9d1b08b3-ba1e-41f6-a466-1ac1e62eb5f0",
+                    "name": "conduct ICT code review",
+                    "level": 7
+                }
             ]
         },
         {
@@ -730,21 +747,21 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/f5b33464-4df9-4cf3-b468-b0a2d6b3ee85",
-                "name": "operate 3D computer graphics software",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/6469f571-ba92-4528-8b9f-ad9faa51e42e",
-                "name": "marker making",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/e465a154-93f7-4973-9ce1-31659fe16dd2",
-                "name": "principles of artificial intelligence",
-                "level": 7
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/f5b33464-4df9-4cf3-b468-b0a2d6b3ee85",
+                    "name": "operate 3D computer graphics software",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/6469f571-ba92-4528-8b9f-ad9faa51e42e",
+                    "name": "marker making",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/e465a154-93f7-4973-9ce1-31659fe16dd2",
+                    "name": "principles of artificial intelligence",
+                    "level": 7
+                }
             ]
         },
         {
@@ -762,16 +779,16 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/80130e9c-3ce8-4997-8467-c89f36967b83",
-                "name": "sell academic books",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/30d49832-84bd-4d97-9441-aef97a76a8d0",
-                "name": "apply problem solving in social service",
-                "level": 7
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/80130e9c-3ce8-4997-8467-c89f36967b83",
+                    "name": "sell academic books",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/30d49832-84bd-4d97-9441-aef97a76a8d0",
+                    "name": "apply problem solving in social service",
+                    "level": 7
+                }
             ]
         },
         {
@@ -789,21 +806,21 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/625b57ee-29d4-425b-bf99-9fd54dd021fe",
-                "name": "Kali Linux",
-                "level": 3
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/6c153605-d62c-4970-81a9-49646ab32032",
-                "name": "consumer electronics",
-                "level": 3
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/3e40c7d0-0e36-4b33-bc33-0aa87eda0561",
-                "name": "electrical engineering",
-                "level": 3
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/625b57ee-29d4-425b-bf99-9fd54dd021fe",
+                    "name": "Kali Linux",
+                    "level": 3
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/6c153605-d62c-4970-81a9-49646ab32032",
+                    "name": "consumer electronics",
+                    "level": 3
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/3e40c7d0-0e36-4b33-bc33-0aa87eda0561",
+                    "name": "electrical engineering",
+                    "level": 3
+                }
             ]
         },
         {
@@ -821,21 +838,21 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/8696aff0-18c0-4ba6-a4d0-9a21861b3e5e",
-                "name": "World Wide Web Consortium standards",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/2180bd8c-86de-4889-8165-adac902eee9d",
-                "name": "embedded systems",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/fb601189-afa9-4a7b-8430-21a906483072",
-                "name": "field-programmable gate arrays",
-                "level": 5
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/8696aff0-18c0-4ba6-a4d0-9a21861b3e5e",
+                    "name": "World Wide Web Consortium standards",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/2180bd8c-86de-4889-8165-adac902eee9d",
+                    "name": "embedded systems",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/fb601189-afa9-4a7b-8430-21a906483072",
+                    "name": "field-programmable gate arrays",
+                    "level": 5
+                }
             ]
         },
         {
@@ -853,21 +870,21 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/cfa2be0d-96d5-4017-a866-962efb9c5070",
-                "name": "signal processing",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/8fa510d0-a8a6-4932-a361-00f8442cfe23",
-                "name": "Wireshark",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/7f1a7abb-9208-48b7-8b84-2c1f283a50a0",
-                "name": "call routing",
-                "level": 5
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/cfa2be0d-96d5-4017-a866-962efb9c5070",
+                    "name": "signal processing",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/8fa510d0-a8a6-4932-a361-00f8442cfe23",
+                    "name": "Wireshark",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/7f1a7abb-9208-48b7-8b84-2c1f283a50a0",
+                    "name": "call routing",
+                    "level": 5
+                }
             ]
         },
         {
@@ -885,21 +902,21 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
-                "name": "data mining",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/4b04a0ea-d5a8-4fab-9ff7-c1befe2a57f1",
-                "name": "apply deep tissue massage",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/e465a154-93f7-4973-9ce1-31659fe16dd2",
-                "name": "principles of artificial intelligence",
-                "level": 7
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
+                    "name": "data mining",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/4b04a0ea-d5a8-4fab-9ff7-c1befe2a57f1",
+                    "name": "apply deep tissue massage",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/e465a154-93f7-4973-9ce1-31659fe16dd2",
+                    "name": "principles of artificial intelligence",
+                    "level": 7
+                }
             ]
         },
         {
@@ -917,26 +934,26 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/2164e860-7f20-48bc-b98c-5d9f8a561550",
-                "name": "design computer network",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/0ab03c6c-281b-48f4-83e0-10eeb27a1bae",
-                "name": "network management system tools",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/bd14968e-e409-45af-b362-3495ed7b10e0",
-                "name": "cloud technologies",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/d2adb565-a865-424d-aeb5-9fbcbf2afe2a",
-                "name": "Joomla",
-                "level": 7
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/2164e860-7f20-48bc-b98c-5d9f8a561550",
+                    "name": "design computer network",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/0ab03c6c-281b-48f4-83e0-10eeb27a1bae",
+                    "name": "network management system tools",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/bd14968e-e409-45af-b362-3495ed7b10e0",
+                    "name": "cloud technologies",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/d2adb565-a865-424d-aeb5-9fbcbf2afe2a",
+                    "name": "Joomla",
+                    "level": 7
+                }
             ]
         },
         {
@@ -954,16 +971,16 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787",
-                "name": "computer science",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/6860efa0-dcf4-441f-94c0-73826fa95d33",
-                "name": "research and development in textiles",
-                "level": 7
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/7b5cce4d-c7fe-4119-b48f-70aa05391787",
+                    "name": "computer science",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/6860efa0-dcf4-441f-94c0-73826fa95d33",
+                    "name": "research and development in textiles",
+                    "level": 7
+                }
             ]
         },
         {
@@ -981,26 +998,26 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/6055f185-3214-491e-975a-cfcc1756fe1d",
-                "name": "metal forming technologies",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/bf6c5ed4-84af-440f-abcc-7fa5ba19c738",
-                "name": "real-time computing",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/70a7b3b3-31ef-4b29-a30f-bb7299dff39b",
-                "name": "sensors",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/bf1f763e-c505-46e7-8af3-e48f13ec5f44",
-                "name": "control engineering",
-                "level": 7
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/6055f185-3214-491e-975a-cfcc1756fe1d",
+                    "name": "metal forming technologies",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/bf6c5ed4-84af-440f-abcc-7fa5ba19c738",
+                    "name": "real-time computing",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/70a7b3b3-31ef-4b29-a30f-bb7299dff39b",
+                    "name": "sensors",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/bf1f763e-c505-46e7-8af3-e48f13ec5f44",
+                    "name": "control engineering",
+                    "level": 7
+                }
             ]
         },
         {
@@ -1018,21 +1035,21 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/fff0e2cd-d0bd-4b02-9daf-158b79d9688a",
-                "name": "natural language processing",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/2af29864-c941-40a5-ae7b-2b6c4b92c0d7",
-                "name": "speech recognition",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/1f403e44-7a79-4b91-b86a-e406208be161",
-                "name": "possess visual literacy",
-                "level": 7
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/fff0e2cd-d0bd-4b02-9daf-158b79d9688a",
+                    "name": "natural language processing",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/2af29864-c941-40a5-ae7b-2b6c4b92c0d7",
+                    "name": "speech recognition",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/1f403e44-7a79-4b91-b86a-e406208be161",
+                    "name": "possess visual literacy",
+                    "level": 7
+                }
             ]
         },
         {
@@ -1050,21 +1067,21 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/bf1f763e-c505-46e7-8af3-e48f13ec5f44",
-                "name": "control engineering",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/a432ffcd-b58d-4417-836c-ea3282b626ca",
-                "name": "run simulations",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/cc922128-f687-414a-95e0-286597e065ad",
-                "name": "maintain nets",
-                "level": 7
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/bf1f763e-c505-46e7-8af3-e48f13ec5f44",
+                    "name": "control engineering",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/a432ffcd-b58d-4417-836c-ea3282b626ca",
+                    "name": "run simulations",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/cc922128-f687-414a-95e0-286597e065ad",
+                    "name": "maintain nets",
+                    "level": 7
+                }
             ]
         },
         {
@@ -1082,16 +1099,16 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/cfa2be0d-96d5-4017-a866-962efb9c5070",
-                "name": "signal processing",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/6055f185-3214-491e-975a-cfcc1756fe1d",
-                "name": "metal forming technologies",
-                "level": 7
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/cfa2be0d-96d5-4017-a866-962efb9c5070",
+                    "name": "signal processing",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/6055f185-3214-491e-975a-cfcc1756fe1d",
+                    "name": "metal forming technologies",
+                    "level": 7
+                }
             ]
         },
         {
@@ -1109,21 +1126,21 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/54804209-6aac-4ca4-bf3c-aef4fbe18f8c",
-                "name": "principles of mechanical engineering",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/b34e2ba1-9080-48c9-9b42-ee9192a4d3f1",
-                "name": "use CAD software",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/9ff9db9d-d14b-426e-83f3-e7449af6c79f",
-                "name": "manage data",
-                "level": 5
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/54804209-6aac-4ca4-bf3c-aef4fbe18f8c",
+                    "name": "principles of mechanical engineering",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/b34e2ba1-9080-48c9-9b42-ee9192a4d3f1",
+                    "name": "use CAD software",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/9ff9db9d-d14b-426e-83f3-e7449af6c79f",
+                    "name": "manage data",
+                    "level": 5
+                }
             ]
         },
         {
@@ -1141,46 +1158,46 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/e87ec79a-c9ff-46f5-84fa-7a0f394cdf40",
-                "name": "robotics",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/d32db06e-bd06-4415-a7ab-1b0ee68caa9a",
-                "name": "ICT encryption",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/82313e12-9d39-47d1-b7c9-78bbd6bb50e2",
-                "name": "CAE software",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/09f4c52b-ac72-4f0e-a8ae-78bb1d7bffba",
-                "name": "transportation software related to an ERP system",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/7cbc635a-596b-4784-abba-31526a1fe92f",
-                "name": "implement relevant technical skills to perform at the highest level in sport",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/16636767-c215-4cf0-b126-e144fea20926",
-                "name": "use e-health and mobile health technologies",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/118a9b27-1c5a-4214-b685-1a4d9e6365ea",
-                "name": "computer forensics",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/9227266e-36c5-4e34-99da-caba3bd44d02",
-                "name": "remove rust from motor vehicles",
-                "level": 7
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/e87ec79a-c9ff-46f5-84fa-7a0f394cdf40",
+                    "name": "robotics",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/d32db06e-bd06-4415-a7ab-1b0ee68caa9a",
+                    "name": "ICT encryption",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/82313e12-9d39-47d1-b7c9-78bbd6bb50e2",
+                    "name": "CAE software",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/09f4c52b-ac72-4f0e-a8ae-78bb1d7bffba",
+                    "name": "transportation software related to an ERP system",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/7cbc635a-596b-4784-abba-31526a1fe92f",
+                    "name": "implement relevant technical skills to perform at the highest level in sport",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/16636767-c215-4cf0-b126-e144fea20926",
+                    "name": "use e-health and mobile health technologies",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/118a9b27-1c5a-4214-b685-1a4d9e6365ea",
+                    "name": "computer forensics",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/9227266e-36c5-4e34-99da-caba3bd44d02",
+                    "name": "remove rust from motor vehicles",
+                    "level": 7
+                }
             ]
         },
         {
@@ -1198,21 +1215,21 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/98301d4a-2cc3-439d-8d7f-0b6ac76302bb",
-                "name": "business process modelling",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/7add3681-17b6-4027-8a9d-ee92d2b96a42",
-                "name": "manage workflow processes",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/625b57ee-29d4-425b-bf99-9fd54dd021fe",
-                "name": "Kali Linux",
-                "level": 5
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/98301d4a-2cc3-439d-8d7f-0b6ac76302bb",
+                    "name": "business process modelling",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/7add3681-17b6-4027-8a9d-ee92d2b96a42",
+                    "name": "manage workflow processes",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/625b57ee-29d4-425b-bf99-9fd54dd021fe",
+                    "name": "Kali Linux",
+                    "level": 5
+                }
             ]
         },
         {
@@ -1230,21 +1247,21 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/625b57ee-29d4-425b-bf99-9fd54dd021fe",
-                "name": "Kali Linux",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/a703b581-ad64-4791-8bb3-624aea569fa5",
-                "name": "maintain contract administration",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
-                "name": "use object-oriented programming",
-                "level": 5
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/625b57ee-29d4-425b-bf99-9fd54dd021fe",
+                    "name": "Kali Linux",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/a703b581-ad64-4791-8bb3-624aea569fa5",
+                    "name": "maintain contract administration",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/5b9cde20-f1b9-4adc-bfb3-dbf70b14138d",
+                    "name": "use object-oriented programming",
+                    "level": 5
+                }
             ]
         },
         {
@@ -1262,21 +1279,21 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/cfa2be0d-96d5-4017-a866-962efb9c5070",
-                "name": "signal processing",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/e87ec79a-c9ff-46f5-84fa-7a0f394cdf40",
-                "name": "robotics",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/625b57ee-29d4-425b-bf99-9fd54dd021fe",
-                "name": "Kali Linux",
-                "level": 5
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/cfa2be0d-96d5-4017-a866-962efb9c5070",
+                    "name": "signal processing",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/e87ec79a-c9ff-46f5-84fa-7a0f394cdf40",
+                    "name": "robotics",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/625b57ee-29d4-425b-bf99-9fd54dd021fe",
+                    "name": "Kali Linux",
+                    "level": 5
+                }
             ]
         },
         {
@@ -1294,21 +1311,21 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/8696aff0-18c0-4ba6-a4d0-9a21861b3e5e",
-                "name": "World Wide Web Consortium standards",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/902fb91c-3113-4004-9b4f-79aa86b638b7",
-                "name": "web application security threats",
-                "level": 5
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/625b57ee-29d4-425b-bf99-9fd54dd021fe",
-                "name": "Kali Linux",
-                "level": 5
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/8696aff0-18c0-4ba6-a4d0-9a21861b3e5e",
+                    "name": "World Wide Web Consortium standards",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/902fb91c-3113-4004-9b4f-79aa86b638b7",
+                    "name": "web application security threats",
+                    "level": 5
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/625b57ee-29d4-425b-bf99-9fd54dd021fe",
+                    "name": "Kali Linux",
+                    "level": 5
+                }
             ]
         },
         {
@@ -1326,16 +1343,16 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/f54cb941-6e9b-43ee-a135-9fda4ad7237b",
-                "name": "manage aftersales processes to comply with business standards",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/7add3681-17b6-4027-8a9d-ee92d2b96a42",
-                "name": "manage workflow processes",
-                "level": 7
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/f54cb941-6e9b-43ee-a135-9fda4ad7237b",
+                    "name": "manage aftersales processes to comply with business standards",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/7add3681-17b6-4027-8a9d-ee92d2b96a42",
+                    "name": "manage workflow processes",
+                    "level": 7
+                }
             ]
         },
         {
@@ -1353,26 +1370,26 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
-                "name": "data mining",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/c3e36d05-8ae8-447f-bb2b-6f9409f85389",
-                "name": "deliver visual presentation of data",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/71b48d23-8a2d-4f99-8d90-7e904de607ca",
-                "name": "aquaculture industry",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/0df2e216-68ae-4952-b9dc-3c2f2bc04fe3",
-                "name": "maintain database",
-                "level": 7
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
+                    "name": "data mining",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/c3e36d05-8ae8-447f-bb2b-6f9409f85389",
+                    "name": "deliver visual presentation of data",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/71b48d23-8a2d-4f99-8d90-7e904de607ca",
+                    "name": "aquaculture industry",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/0df2e216-68ae-4952-b9dc-3c2f2bc04fe3",
+                    "name": "maintain database",
+                    "level": 7
+                }
             ]
         },
         {
@@ -1390,21 +1407,21 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
-                "name": "data mining",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/e465a154-93f7-4973-9ce1-31659fe16dd2",
-                "name": "principles of artificial intelligence",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/74b89bd4-3490-401b-8be0-f1324f062793",
-                "name": "evolutionary biology",
-                "level": 7
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/25f0ea33-b4a2-4f31-b7b4-7d20e827b180",
+                    "name": "data mining",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/e465a154-93f7-4973-9ce1-31659fe16dd2",
+                    "name": "principles of artificial intelligence",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/74b89bd4-3490-401b-8be0-f1324f062793",
+                    "name": "evolutionary biology",
+                    "level": 7
+                }
             ]
         },
         {
@@ -1422,26 +1439,26 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/625b57ee-29d4-425b-bf99-9fd54dd021fe",
-                "name": "Kali Linux",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/6833e58b-eceb-4599-9375-1b7e6ec64087",
-                "name": "ensure information security",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/18ab25a5-ce2d-4cd5-b7b0-3890f595f77d",
-                "name": "manage alarm system",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/3a6b6485-8775-44b9-aba8-0ae06a53ce2f",
-                "name": "military code",
-                "level": 7
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/625b57ee-29d4-425b-bf99-9fd54dd021fe",
+                    "name": "Kali Linux",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/6833e58b-eceb-4599-9375-1b7e6ec64087",
+                    "name": "ensure information security",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/18ab25a5-ce2d-4cd5-b7b0-3890f595f77d",
+                    "name": "manage alarm system",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/3a6b6485-8775-44b9-aba8-0ae06a53ce2f",
+                    "name": "military code",
+                    "level": 7
+                }
             ]
         },
         {
@@ -1459,26 +1476,26 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/bd14968e-e409-45af-b362-3495ed7b10e0",
-                "name": "cloud technologies",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/eb6b7a26-69ab-43f5-9ab4-d09f8904f8e0",
-                "name": "follow up pipeline integrity management priorities",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/902fb91c-3113-4004-9b4f-79aa86b638b7",
-                "name": "web application security threats",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/c062bab3-3ea0-4291-9220-a2d8fef4bead",
-                "name": "SQL Server",
-                "level": 7
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/bd14968e-e409-45af-b362-3495ed7b10e0",
+                    "name": "cloud technologies",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/eb6b7a26-69ab-43f5-9ab4-d09f8904f8e0",
+                    "name": "follow up pipeline integrity management priorities",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/902fb91c-3113-4004-9b4f-79aa86b638b7",
+                    "name": "web application security threats",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/c062bab3-3ea0-4291-9220-a2d8fef4bead",
+                    "name": "SQL Server",
+                    "level": 7
+                }
             ]
         },
         {
@@ -1496,21 +1513,21 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/d32db06e-bd06-4415-a7ab-1b0ee68caa9a",
-                "name": "ICT encryption",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/82313e12-9d39-47d1-b7c9-78bbd6bb50e2",
-                "name": "CAE software",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/efaef6b2-1435-436f-94b6-ead3bcf0db9c",
-                "name": "provide strategies of differential diagnosis",
-                "level": 7
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/d32db06e-bd06-4415-a7ab-1b0ee68caa9a",
+                    "name": "ICT encryption",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/82313e12-9d39-47d1-b7c9-78bbd6bb50e2",
+                    "name": "CAE software",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/efaef6b2-1435-436f-94b6-ead3bcf0db9c",
+                    "name": "provide strategies of differential diagnosis",
+                    "level": 7
+                }
             ]
         },
         {
@@ -1528,26 +1545,26 @@
             "category": "University Course",
             "is_public": true,
             "skills_covered": [
-            {
-                "uri": "http://data.europa.eu/esco/skill/6469f571-ba92-4528-8b9f-ad9faa51e42e",
-                "name": "marker making",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/9136cbf1-7916-4f1c-bc9a-0318ee1d6016",
-                "name": "human-computer interaction",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/08f0af26-2178-40d2-9267-6d50a7346555",
-                "name": "combine business technology with user experience",
-                "level": 7
-            },
-            {
-                "uri": "http://data.europa.eu/esco/skill/e8ef317f-c880-4c7a-929f-e08053f976bb",
-                "name": "develop strategies for accessibility",
-                "level": 7
-            }
+                {
+                    "uri": "http://data.europa.eu/esco/skill/6469f571-ba92-4528-8b9f-ad9faa51e42e",
+                    "name": "marker making",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/9136cbf1-7916-4f1c-bc9a-0318ee1d6016",
+                    "name": "human-computer interaction",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/08f0af26-2178-40d2-9267-6d50a7346555",
+                    "name": "combine business technology with user experience",
+                    "level": 7
+                },
+                {
+                    "uri": "http://data.europa.eu/esco/skill/e8ef317f-c880-4c7a-929f-e08053f976bb",
+                    "name": "develop strategies for accessibility",
+                    "level": 7
+                }
             ]
         }
     ]

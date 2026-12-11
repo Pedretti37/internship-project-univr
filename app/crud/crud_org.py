@@ -91,9 +91,9 @@ def get_all_orgs() -> List[Organization]:
     return all_organizations
 
 ### --- Create Invitation --- ###
-def create_invitation(orgname: str, username: str) -> bool:
+def create_invitation(org: Organization, username: str) -> bool:
     invitation = Invitation(
-        orgname=orgname,
+        orgname=org.orgname,
         username=username,
         status="pending"
     )
@@ -101,6 +101,10 @@ def create_invitation(orgname: str, username: str) -> bool:
     inv_path = os.path.join(DATA_INV_DIR, f"{invitation.id}.json")
     with open(inv_path, "w", encoding="utf-8") as f:
         f.write(invitation.model_dump_json(indent=4))
+        org.pending_members[username] = []
+        update = update_org(org)
+        if not update:
+            return False
         return True 
     
     return False

@@ -240,7 +240,7 @@
 
             <section class="card">
                 {% if user.skill_gap or recommended_courses%}
-                    <button onclick="downloadPDF()" class="btn btn-primary">📄 Export PDF</button>
+                    <button onclick="downloadPDF()" class="btn btn-primary">Export PDF</button>
                 {% endif %}
             </section>
         {% endif %}
@@ -328,6 +328,18 @@
                     </div>
                 {% else %}
                     <p>---</p>
+                {% endif %}
+            </section>
+        </div>
+        <div>
+            <section class="card">
+                {% if is_manager or org %}
+                <form method="post" action="/manager/delete_project"
+                    onsubmit="return confirm('Delete this project?');">
+                    <input type="hidden" name="project_id" value="{{ current_project.id }}">
+                    <button type="submit" class="btn btn-cancel">Delete this project</button>
+                </form>
+                <p><small>Deleting a project cannot be undone.</small></p>
                 {% endif %}
             </section>
         </div>

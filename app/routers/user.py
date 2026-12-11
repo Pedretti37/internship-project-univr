@@ -688,6 +688,15 @@ async def decline_invitation(
     
     inv = crud_org.get_inv_by_id(inv_id)
     if inv:
+        # Remove user from the organization's pending_members
+        org = crud_org.get_org_by_orgname(inv.orgname)
+        if org and getattr(org, 'pending_members', None) and user.username in org.pending_members:
+            del org.pending_members[user.username]
+            update_org = crud_org.update_org(org)
+            if not update_org:
+                msg = urllib.parse.quote("Failed to update organization pending members.")
+                return RedirectResponse(url=f"/user_profile?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
+
         inv.status = "declined"
         update = crud_org.update_invitation(inv)
         if not update:
@@ -712,6 +721,7 @@ async def leave_org(
         return RedirectResponse(url=f"/user_profile?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
     
     user.organization = None
+    user.level = "individual"
     update = crud_user.update_user(user)
     if not update:
         msg = urllib.parse.quote("Failed to leave organization.")
@@ -876,6 +886,7 @@ async def create_project_form(
 
     # member list for assignment with checkboxes
     members = crud_user.get_users_by_usernames(org.members)
+    members.remove(user)  # Remove the manager from the list of assignable members
 
     return templates.TemplateResponse(
         request=request,
@@ -899,6 +910,10 @@ async def create_project_submit(
 
     orgname = user.organization
     org = crud_org.get_org_by_orgname(orgname)
+
+    # Adding automatically the manager to the assigned members list if not already present
+    if user.username not in members_list:
+        members_list.append(user.username)
 
     new_project = Project(
         name=name,
@@ -1296,3 +1311,30 @@ async def project_forecast_gap_courses(
             "current_year": datetime.now().year
         }
     )
+
+### --- Delete Project --- ###
+@router.post("/manager/delete_project", response_class=RedirectResponse)
+async def delete_project(
+    user: User = Depends(get_current_user),
+    project_id: str = Form(...)
+):
+    if not user:
+        return RedirectResponse(url="/", status_code=status.HTTP_303_SEE_OTHER)
+
+    orgname = user.organization
+    org = crud_org.get_org_by_orgname(orgname)
+
+    project_to_delete = next((p for p in org.projects if str(p.id) == project_id), None)
+    if not project_to_delete:
+        msg = urllib.parse.quote("Project not found.")
+        return RedirectResponse(url=f"/user_home?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
+
+    org.projects.remove(project_to_delete)
+    update = crud_org.update_org(org)
+    if not update:
+        msg = urllib.parse.quote("Failed to delete project.")
+        return RedirectResponse(url=f"/user_home?error={msg}", status_code=status.HTTP_303_SEE_OTHER)
+
+    msg = urllib.parse.quote(f"Project '{project_to_delete.name}' deleted successfully.")
+    return RedirectResponse(url=f"/user_home?success={msg}", status_code=status.HTTP_303_SEE_OTHER)
+
